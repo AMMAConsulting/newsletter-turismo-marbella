@@ -1,25 +1,15 @@
 {
- "generado": "2026-11-23T08:20:59Z",
- "edicion": "2026-S48",
- "edicion_texto": "Semana del 23 de noviembre de 2026",
- "envio": "2026-11-24T13:30:00+01:00",
- "envio_texto": "martes 24 de noviembre a las 13:30",
+ "generado": "2026-11-30T19:51:26Z",
+ "edicion": "2026-S49",
+ "edicion_texto": "Semana del 30 de noviembre de 2026",
+ "envio": "2026-12-01T13:30:00+01:00",
+ "envio_texto": "martes 1 de diciembre a las 13:30",
  "tema": {
-  "id": "hoteles",
-  "etiqueta": "TEMA DE LA SEMANA · HOTELES",
-  "foco": "Hoteles: viajeros, pernoctaciones, ocupación, estancia media, tarifa media (ADR) y RevPAR."
+  "id": "extrahotelero",
+  "etiqueta": "TEMA DE LA SEMANA · APARTAMENTOS Y VIVIENDAS TURÍSTICAS",
+  "foco": "Alojamiento extrahotelero: apartamentos turísticos (pernoctaciones, ocupación, origen) y viviendas de uso turístico (número y plazas)."
  },
- "novedades": [
-  "Viajeros en hoteles (octubre de 2026)",
-  "Pernoctaciones en hoteles (octubre de 2026)",
-  "Viajeros residentes en España (octubre de 2026)",
-  "Viajeros extranjeros (octubre de 2026)",
-  "Ocupación hotelera por plazas (%) (octubre de 2026)",
-  "Estancia media (días) (octubre de 2026)",
-  "Tarifa media diaria ADR (€) (octubre de 2026)",
-  "Ingreso por habitación disponible RevPAR (€) (octubre de 2026)",
-  "Cuota de viajeros extranjeros en hoteles (%) (octubre de 2026)"
- ],
+ "novedades": [],
  "turismo_marbella": {
   "viajeros_hotel": {
    "periodo": "2026-10",
@@ -240,388 +230,328 @@
  },
  "noticias_candidatas": [
   {
-   "titular": "El precio medio diario (ADR) en los hoteles españoles escala hasta los 177,7€ en los nueve primeros meses del año, un 5,5% más que en 2025 - Gaceta del Turismo -",
-   "fuente": "Gaceta del Turismo -",
-   "fecha": "2026-11-23",
-   "enlace": "https://gacetadelturismo.com/hoteles/el-precio-medio-diario-adr-en-los-hoteles-espanoles-escala-hasta-los-1777e-en-los-nueve-primeros-meses-del-ano-un-55-mas-que-en-2025/",
-   "medios": 4,
+   "titular": "Marbella Arena impulsa la transformación de la antigua plaza de toros de Puerto Banús con 50 millones para un hotel y una residencia de estudiantes",
+   "fuente": "El Economista",
+   "fecha": "2026-11-30",
+   "enlace": "https://www.eleconomista.es/transportes-turismo/noticias/14032507/11/26/marbella-arena-impulsa-la-transformacion-de-la-antigua-plaza-de-toros-de-puerto-banus-con-50-millones-para-un-hotel-y-una-residencia-de-estudiantes.html",
+   "medios": 5,
    "otros_titulares": [
-    "Marbella se mantiene como destino hotelero más caro con un precio medio de 408 euros por noche",
-    "El precio medio en los hoteles españoles se incrementa un 5,5 %, hasta 178 euros",
-    "El precio medio diario de los hoteles españoles alcanza los 177,7 euros hasta septiembre, un 5,5% más"
+    "Marbella Arena albergará un hotel boutique y una residencia de estudiantes con más de 100 plazas",
+    "La antigua plaza de toros de Puerto Banús albergará un hotel y una residencia de estudiantes",
+    "De plaza de toros a complejo con hotel y residencia de estudiantes: el plan de 50 millones para Marbella Arena"
    ],
    "id": 1,
-   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S48-01.jpg"
+   "imagen": "%%FOTO_URL%%"
   },
   {
-   "titular": "La Costa del Sol refuerza la promoción del destino en la recta final de año",
-   "fuente": "Diario Sur",
-   "fecha": "2026-11-23",
-   "enlace": "https://www.diariosur.es/turismo/costa-sol-refuerza-promocion-destino-recta-final-20261119063001-nt_amp.html",
-   "medios": 4,
+   "titular": "Marbella y San Pedro Alcántara iluminan la Navidad y ponen música el inicio de las fiestas",
+   "fuente": "Ayuntamiento de Marbella",
+   "fecha": "2026-11-30",
+   "enlace": "https://www.marbella.es/actualidad/noticias/marbella-y-san-pedro-alcantara-iluminan-la-navidad-y-ponen-musica-el-inicio-de-las-fiestas.html",
+   "medios": 1,
    "otros_titulares": [
-    "Turismo Costa del Sol refuerza su promoción del segmento idiomático en ICEF Berlín con 3.000 profesionales del sector educativo internacional",
-    "Turismo Costa del Sol refuerza su promoción en Islandia y pone en valor las conexiones aéreas directas durante el invierno",
-    "La Costa del Sol se acerca a Berlín para promocionar el turismo idiomático con talleres, seminarios y encuentros"
+    "San Pedro Alcántara impulsa una recogida solidaria de juguetes con un pasacalles...",
+    "Más de una veintena de actividades conforman el programa ‘Navidad entre...",
+    "El Ayuntamiento diseña un programa de Navidad “variado y para todos los..."
    ],
    "id": 2,
-   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S48-02.jpg"
+   "imagen": "%%FOTO_URL%%"
   },
   {
-   "titular": "Magia para animar al Casco Antiguo de Marbella durante la temporada baja",
-   "fuente": "La Opinión de Málaga",
-   "fecha": "2026-11-23",
-   "enlace": "https://www.laopiniondemalaga.es/marbella/2026/11/23/magia-marbella-comercio-136705033.html",
+   "titular": "La alcaldesa destaca la fortaleza del tejido empresarial de Marbella y su...",
+   "fuente": "Ayuntamiento de Marbella",
+   "fecha": "2026-11-30",
+   "enlace": "https://www.marbella.es/actualidad/noticias/la-alcaldesa-destaca-la-fortaleza-del-tejido-empresarial-de-marbella-y-su-apuesta-por-la-excelencia-en-la-xxvi-gala-de-premios-de-cit.html",
    "medios": 1,
    "otros_titulares": [],
    "id": 3,
-   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S48-03.jpg"
+   "imagen": "%%FOTO_URL%%"
   },
   {
-   "titular": "El turismo no echará de menos a las dos Sánchez",
-   "fuente": "Preferente.com",
-   "fecha": "2026-11-23",
-   "enlace": "https://www.preferente.com/rss1/el-turismo-no-echara-de-menos-a-las-dos-sanchez-353186.html",
-   "medios": 1,
-   "otros_titulares": [],
+   "titular": "Meliá reabrirá el hotel Don Pepe de Marbella tras una reforma de más de 50 millones",
+   "fuente": "Brains Real Estate News",
+   "fecha": "2026-11-30",
+   "enlace": "https://brainsre.news/melia-reabrira-hotel-don-pepe-marbella-reforma-50-m/",
+   "medios": 10,
+   "otros_titulares": [
+    "Hotel Don Pepe Gran Meliá reabre sus puertas con 178 suites mirando al Mediterráneo - Gaceta del Turismo -",
+    "El hotel Don Pepe Gran Meliá reabrirá en Marbella el 21 de diciembre con 14 suites con piscina privada",
+    "Hotel Don Pepe Gran Meliá reabre el 21 de diciembre"
+   ],
    "id": 4,
-   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S48-04.jpg"
+   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S49-04.jpg"
   },
   {
-   "titular": "Málaga: el 22 por ciento de la población vive del turismo",
-   "fuente": "Preferente.com",
-   "fecha": "2026-11-22",
-   "enlace": "https://www.preferente.com/noticias-de-hoteles/malaga-el-22-por-ciento-de-la-poblacion-vive-del-turismo-353150.html",
+   "titular": "La Costa del Sol consolida su posicionamiento internacional como destino de referencia para el golf femenino",
+   "fuente": "Malaga Actualidad",
+   "fecha": "2026-11-30",
+   "enlace": "https://www.malagactualidad.es/teletipos/77041-la-costa-del-sol-consolida-su-posicionamiento-internacional-como-destino-de-referencia-para-el-golf-",
    "medios": 1,
    "otros_titulares": [],
    "id": 5,
-   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S48-05.jpg"
+   "imagen": "%%FOTO_URL%%"
   },
   {
-   "titular": "CIT Marbella y la Facultad de Turismo de la UMA firman un acuerdo para acercar el ámbito universitario al tejido empresarial",
-   "fuente": "Al Sol de la Costa",
-   "fecha": "2026-11-22",
-   "enlace": "https://alsoldelacosta.com/cit-marbella-y-la-facultad-de-turismo-de-la-uma-firman-un-acuerdo-para-acercar-el-ambito-universitario-al-tejido-empresarial/",
-   "medios": 2,
-   "otros_titulares": [
-    "CIT Marbella y la Facultad de Turismo de la UMA acuerdan una colaboración"
-   ],
+   "titular": "Mancomunidad Axarquía Costa del Sol impulsa la adhesión de empresas y servicios turísticos al nuevo modelo de calidad SICTED",
+   "fuente": "InfoAxarquia",
+   "fecha": "2026-11-30",
+   "enlace": "https://infoaxarquia.es/2026/11/30/mancomunidad-axarquia-costa-del-sol-impulsa-la-adhesion-de-empresas-y-servicios-turisticos-al-nuevo-modelo-de-calidad-sicted/",
+   "medios": 1,
+   "otros_titulares": [],
    "id": 6,
-   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S48-06.jpg"
+   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S49-06.jpg"
   },
   {
-   "titular": "Los hoteles evolucionan para sacar partido a cada segundo y metro cuadrado",
-   "fuente": "ABC",
-   "fecha": "2026-11-21",
-   "enlace": "https://www.abc.es/economia/hoteles-evolucionan-sacar-partido-segundo-metro-cuadrado-20261122001201-nt_amp.html",
+   "titular": "Andalucía se lanza a la conquista del turismo de lujo internacional con su primer expositor propio en la ILTM de Cannes",
+   "fuente": "Al Sol de la Costa",
+   "fecha": "2026-11-30",
+   "enlace": "https://alsoldelacosta.com/andalucia-se-lanza-a-la-conquista-del-turismo-de-lujo-internacional-con-su-primer-expositor-propio-en-la-iltm-de-cannes/",
    "medios": 1,
    "otros_titulares": [],
    "id": 7,
-   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S48-07.jpg"
+   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S49-07.jpg"
   },
   {
-   "titular": "Marbella y la UMA se alían para impulsar la innovación y la formación en el sector turístico",
-   "fuente": "Área Costa del Sol",
-   "fecha": "2026-11-21",
-   "enlace": "https://www.areacostadelsol.com/marbella/marbella-uma-alian-impulsar-innovacion-sector-turistico/",
+   "titular": "Ceuta, distinguida con el Premio Institución en la XXVI edición de los Premios Empresariales de CIT Marbella",
+   "fuente": "Ceuta Televisión",
+   "fecha": "2026-11-30",
+   "enlace": "https://www.ceutatv.com/politica/ceuta-distinguida-premio-institucion-xxvi-edicion-premios-empresariales-cit-marbella/20261130173848262679.html",
    "medios": 1,
    "otros_titulares": [],
    "id": 8,
-   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S48-08.jpg"
+   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S49-08.jpg"
   },
   {
-   "titular": "El Ayuntamiento rinde homenaje a los 75 trabajadores municipales jubilados este...",
-   "fuente": "Ayuntamiento de Marbella",
-   "fecha": "2026-11-20",
-   "enlace": "https://www.marbella.es/actualidad/noticias/el-ayuntamiento-rinde-homenaje-a-los-75-trabajadores-municipales-jubilados-este-ano-y-reconoce-su-dedicacion-al-servicio-publico.html",
+   "titular": "Curazao espera más turistas argentinos tras la extensión de los vuelos de Aerolíneas Argentinas",
+   "fuente": "Noticias de Bariloche",
+   "fecha": "2026-11-30",
+   "enlace": "https://www.noticiasdebariloche.com.ar/curazao-espera-mas-turistas-argentinos-tras-la-extension-de-los-vuelos-de-aerolineas-argentinas/",
    "medios": 1,
    "otros_titulares": [],
    "id": 9,
    "imagen": "%%FOTO_URL%%"
   },
   {
-   "titular": "El Consejo Municipal de Infancia y Adolescencia celebra una nueva sesión para...",
-   "fuente": "Ayuntamiento de Marbella",
-   "fecha": "2026-11-20",
-   "enlace": "https://www.marbella.es/actualidad/noticias/el-consejo-municipal-de-infancia-y-adolescencia-celebra-una-nueva-sesion-para-abordar-cuestiones-de-interes-para-este-sector-de-la-poblacion.html",
-   "medios": 1,
-   "otros_titulares": [],
+   "titular": "Anna Huang hace historia en el Andalucía Costa del Sol Open de España presented by Oysho",
+   "fuente": "Real Federación Española de Golf",
+   "fecha": "2026-11-29",
+   "enlace": "https://rfegolf.es/noticia/anna-huang-hace-historia-en-el-andalucia-costa-del-sol-open-de-espana-presented-by-oysho",
+   "medios": 3,
+   "otros_titulares": [
+    "Andalucía Costa del Sol - Open de España Fem...",
+    "«Es un regalo poder venir aquí»: Ana Peláez pone voz a la ilusión en la presentación del Andalucía Costa del Sol Open de España presented by Oysho"
+   ],
    "id": 10,
-   "imagen": "%%FOTO_URL%%"
+   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S49-10.jpg"
   },
   {
-   "titular": "El precio de los hoteles sigue desbocado: subió un 5,5% hasta septiembre y rozó los 178 euros",
-   "fuente": "Cinco Días",
-   "fecha": "2026-11-20",
-   "enlace": "https://cincodias.elpais.com/companias/2026-11-20/el-precio-de-los-hoteles-sigue-desbocado-subio-un-55-hasta-septiembre-y-rozo-los-178-euros.html",
+   "titular": "En su loca carrera hacia los 100 millones de turistas, España se ha encontrado con un peaje: hoteles más caros que nunca",
+   "fuente": "Xataka",
+   "fecha": "2026-11-29",
+   "enlace": "https://www.xataka.com/magnet/su-loca-carrera-100-millones-turistas-espana-se-ha-encontrado-peaje-hoteles-caros-que-nunca",
    "medios": 1,
    "otros_titulares": [],
    "id": 11,
-   "imagen": "%%FOTO_URL%%"
+   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S49-11.jpg"
   },
   {
-   "titular": "Los hoteles de Baleares rozan los 260 euros por noche entre enero y septiembre",
-   "fuente": "Mallorcadiario.com",
-   "fecha": "2026-11-20",
-   "enlace": "https://www.mallorcadiario.com/hoteles-baleares-260-euros-noche-enero-septiembre",
-   "medios": 2,
-   "otros_titulares": [
-    "Precios hoteleros: Marbella y Baleares lideran las subidas en España"
-   ],
+   "titular": "El Ayuntamiento de Marbella destaca la iniciativa de crear una escuela del taxista",
+   "fuente": "AZ Costa del Sol",
+   "fecha": "2026-11-29",
+   "enlace": "https://www.azcostadelsol.com/marbella/el-ayuntamiento-de-marbella-destaca-la-iniciativa-de-crear-una-escuela-del-taxista/",
+   "medios": 1,
+   "otros_titulares": [],
    "id": 12,
-   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S48-12.jpg"
+   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S49-12.jpg"
   },
   {
-   "titular": "Turismo Costa del Sol muestra el Caminito del Rey a medio centenar de participantes de un congreso internacional",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-20",
-   "enlace": "https://www.europapress.es/andalucia/malaga-00356/noticia-turismo-costa-sol-muestra-caminito-rey-medio-centenar-participantes-congreso-internacional-20261120123552.html",
+   "titular": "Formentera, Ibiza y Marbella lideran el ranking de las playas más caras de España para veranear en 2026",
+   "fuente": "Comunicae",
+   "fecha": "2026-11-29",
+   "enlace": "https://comunicae.es/pt/notas-de-prensa/formentera-ibiza-y-marbella-lideran-el-ranking",
    "medios": 1,
    "otros_titulares": [],
    "id": 13,
-   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S48-13.jpg"
+   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S49-13.jpg"
   },
   {
-   "titular": "Turismo Costa del Sol estrena identidad de marca para conmemorar medio siglo de promoción internacional",
-   "fuente": "El Catalán",
-   "fecha": "2026-11-20",
-   "enlace": "https://www.elcatalan.es/turismo-costa-del-sol-estrena-identidad-de-marca-para-conmemorar-medio-siglo-de-promocion-internacional",
-   "medios": 2,
-   "otros_titulares": [
-    "Turismo Costa del Sol estrena identidad corporativa por su 50 aniversario para desestacionalizar destino"
-   ],
-   "id": 14,
-   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S48-14.jpg"
-  },
-  {
-   "titular": "Marbella celebra del 23 al 27 de noviembre la quinta edición de ‘Marcientífica’...",
-   "fuente": "Ayuntamiento de Marbella",
-   "fecha": "2026-11-19",
-   "enlace": "https://www.marbella.es/actualidad/noticias/marbella-celebra-del-23-al-27-de-noviembre-la-quinta-edicion-de-marcientifica-con-expertos-de-primer-nivel-y-propuestas-que-conectan-ciencia-tecnologia-artes-y-humanidades.html",
+   "titular": "El hotel de lujo con 'branded residences' de Hilton en Marbella abrirá en 2029",
+   "fuente": "Idealista",
+   "fecha": "2026-11-28",
+   "enlace": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/28/923886-el-hotel-de-lujo-con-branded-residences-de-hilton-en-marbella-abrira-en-2029",
    "medios": 1,
    "otros_titulares": [],
+   "id": 14,
+   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S49-14.jpg"
+  },
+  {
+   "titular": "Turismo Costa del Sol refuerza la promoción del turismo idiomático con la participación de 20 profesores de español en las jornadas \"Málaga en Español\"",
+   "fuente": "Diputación de Málaga",
+   "fecha": "2026-11-27",
+   "enlace": "https://www.malaga.es/noticias/com1_md3_cd-55213/turismo-costa-del-sol-refuerza-la-promocion-del-turismo-idiomatico-con-la-participacion-de-20-profesores-de-espanol-en-las-jornadas-34-malaga-en-espanol-34",
+   "medios": 2,
+   "otros_titulares": [
+    "La Costa del Sol refuerza la promoción del destino en la recta final de año"
+   ],
    "id": 15,
    "imagen": "%%FOTO_URL%%"
   },
   {
-   "titular": "El Ayuntamiento respalda la XXVI Gala de Premios Empresariales de CIT Marbella,...",
-   "fuente": "Ayuntamiento de Marbella",
-   "fecha": "2026-11-19",
-   "enlace": "https://www.marbella.es/actualidad/noticias/el-ayuntamiento-respalda-la-xxvi-gala-de-premios-empresariales-de-cit-marbella-que-distinguira-el-proximo-27-de-noviembre-a-eladio-rueda-la-ciudad-autonoma-de-ceuta-les-roches-y-nubeseo.html",
+   "titular": "Andalucía: un inmenso parque de ocio, diversión y naturaleza para el turismo familiar",
+   "fuente": "Vozpopuli",
+   "fecha": "2026-11-27",
+   "enlace": "https://www.vozpopuli.com/amp/branded-content/andalucia-un-inmenso-parque-de-ocio-diversion-y-naturaleza-para-el-turismo-familiar.html",
    "medios": 1,
    "otros_titulares": [],
    "id": 16,
-   "imagen": "%%FOTO_URL%%"
+   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S49-16.jpg"
   },
   {
-   "titular": "La alcaldesa mantiene un encuentro con el sector inmobiliario para abordar el...",
+   "titular": "Marbella reclama la necesidad de adoptar medidas urgentes para frenar el encarecimiento de la cesta de la compra",
    "fuente": "Ayuntamiento de Marbella",
-   "fecha": "2026-11-19",
-   "enlace": "https://www.marbella.es/actualidad/noticias/la-alcaldesa-mantiene-un-encuentro-con-el-sector-inmobiliario-para-abordar-el-nuevo-marco-de-ordenacion-urbanistica-del-municipio.html",
+   "fecha": "2026-11-26",
+   "enlace": "https://www.marbella.es/actualidad/noticias/marbella-reclama-la-necesidad-de-adoptar-medidas-urgentes-para-frenar-el-encarecimiento-de-la-cesta-de-la-compra.html",
    "medios": 1,
    "otros_titulares": [],
    "id": 17,
    "imagen": "%%FOTO_URL%%"
   },
   {
-   "titular": "Puente Romano opta por un antiguo directivo para tomar las riendas del complejo",
-   "fuente": "Diario Sur",
-   "fecha": "2026-11-19",
-   "enlace": "https://www.diariosur.es/marbella/puente-romano-opta-antiguo-directivo-tomar-riendas-20261118195814-nt.html",
-   "medios": 4,
-   "otros_titulares": [
-    "Puente Romano Marbella nombra a Francesco Roccato nuevo director general",
-    "Puente Romano Marbella enciende la Navidad el 28 de noviembre con un mes de celebraciones",
-    "Puente Romano Marbella inaugura su temporada navideña bajo el sol el el 28 de noviembre"
-   ],
-   "id": 18,
-   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S48-18.jpg"
-  },
-  {
-   "titular": "La Costa del Sol impulsa su promoción internacional de golf en Londres con cerca de 350 reuniones profesionales",
-   "fuente": "Malaga Actualidad",
-   "fecha": "2026-11-19",
-   "enlace": "https://www.malagactualidad.es/teletipos/76783-la-costa-del-sol-impulsa-su-promocion-internacional-de-golf-en-londres-con-cerca-de-350-reuniones-pr",
+   "titular": "Torremolinos participa en el encuentro de la iniciativa ‘Turismo que Suma’ impulsada por Exceltur",
+   "fuente": "AZ Costa del Sol",
+   "fecha": "2026-11-26",
+   "enlace": "https://www.azcostadelsol.com/torremolinos/torremolinos-participa-en-el-encuentro-de-la-iniciativa-turismo-que-suma-impulsada-por-exceltur/",
    "medios": 1,
    "otros_titulares": [],
-   "id": 19,
-   "imagen": "%%FOTO_URL%%"
+   "id": 18,
+   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S49-18.jpg"
   },
   {
-   "titular": "El turismo emplea en la Costa del Sol a casi el 22% de los ocupados de la provincia hasta septiembre",
-   "fuente": "Diario Sur",
-   "fecha": "2026-11-19",
-   "enlace": "https://www.diariosur.es/turismo/turismo-emplea-costa-sol-ocupados-provincia-septiembre-20261116054516-nt.html",
+   "titular": "Turismo Costa del Sol analiza las tendencias que marcarán el futuro del turismo de lujo en Coming Up Madrid de Spain is Excellence",
+   "fuente": "Al Sol de la Costa",
+   "fecha": "2026-11-26",
+   "enlace": "https://alsoldelacosta.com/turismo-costa-del-sol-analiza-las-tendencias-que-marcaran-el-futuro-del-turismo-de-lujo-en-coming-up-madrid-de-spain-is-excellence/",
+   "medios": 2,
+   "otros_titulares": [
+    "Turismo Costa del Sol presenta en Madrid y Barcelona su nueva identidad de marca a profesionales de medios y creadores de contenido",
+    "Turismo Costa del Sol estrena identidad de marca para conmemorar medio siglo de promoción internacional"
+   ],
+   "id": 19,
+   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S49-19.jpg"
+  },
+  {
+   "titular": "El Ayuntamiento respalda la labor del Economato Solidario Virgen de la Victoria,...",
+   "fuente": "Ayuntamiento de Marbella",
+   "fecha": "2026-11-25",
+   "enlace": "https://www.marbella.es/actualidad/noticias/el-ayuntamiento-respalda-la-labor-del-economato-solidario-virgen-de-la-victoria-que-atiende-cada-mes-a-450-personas-en-marbella-con-la-colaboracion-de-una-treintena-de-voluntarios.html",
    "medios": 1,
    "otros_titulares": [],
    "id": 20,
-   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S48-20.jpg"
+   "imagen": "%%FOTO_URL%%"
   },
   {
-   "titular": "De Mykonos y Tulum a la Costa del Sol: el exclusivo restaurante al aire libre y ‘night-club’ que seduce al tur",
-   "fuente": "Diario AS",
-   "fecha": "2026-11-19",
-   "enlace": "https://as.com/tikitakas/gastronomia/de-mykonos-y-tulum-a-la-costa-del-sol-el-exclusivo-restaurante-al-aire-libre-y-night-club-que-seduce-al-turismo-internacional-en-marbella-f202611-n/",
+   "titular": "Turismo Costa del Sol presenta su identidad de marca a profesionales de medios y creadores de contenido",
+   "fuente": "Europa Press",
+   "fecha": "2026-11-25",
+   "enlace": "https://www.europapress.es/andalucia/malaga-00356/noticia-turismo-costa-sol-presenta-identidad-marca-profesionales-medios-creadores-contenido-20261125151452.html",
    "medios": 1,
    "otros_titulares": [],
    "id": 21,
-   "imagen": "%%FOTO_URL%%"
+   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S49-21.jpg"
   },
   {
-   "titular": "El Ayuntamiento respalda el acuerdo de colaboración entre el CIT Marbella y la...",
-   "fuente": "Ayuntamiento de Marbella",
-   "fecha": "2026-11-17",
-   "enlace": "https://www.marbella.es/actualidad/noticias/el-ayuntamiento-respalda-el-acuerdo-de-colaboracion-entre-el-cit-marbella-y-la-universidad-de-malaga-para-impulsar-la-formacion-y-la-investigacion-turistica-en-la-ciudad.html",
+   "titular": "La edición 2026 de «Saborea Manilva» fijada del 4 al 6 de diciembre",
+   "fuente": "Al Sol de la Costa",
+   "fecha": "2026-11-25",
+   "enlace": "https://alsoldelacosta.com/la-edicion-2026-de-saborea-manilva-fijada-del-4-al-6-de-diciembre/",
    "medios": 1,
    "otros_titulares": [],
    "id": 22,
-   "imagen": "%%FOTO_URL%%"
+   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S49-22.jpg"
   },
   {
-   "titular": "El Pleno aprueba inicialmente el presupuesto municipal de Marbella para 2027,...",
+   "titular": "La alcaldesa se reúne con la Federación Andaluza de Promotores y Constructores...",
    "fuente": "Ayuntamiento de Marbella",
-   "fecha": "2026-11-17",
-   "enlace": "https://www.marbella.es/actualidad/noticias/el-pleno-aprueba-inicialmente-el-presupuesto-municipal-de-marbella-para-2027-que-asciende-a-476-9-millones-de-euros.html",
+   "fecha": "2026-11-24",
+   "enlace": "https://www.marbella.es/actualidad/noticias/la-alcaldesa-se-reune-con-la-federacion-andaluza-de-promotores-y-constructores-para-analizar-el-desarrollo-del-nuevo-planeamiento-urbanistico.html",
    "medios": 1,
    "otros_titulares": [],
    "id": 23,
    "imagen": "%%FOTO_URL%%"
   },
   {
-   "titular": "CIT y la UMA impulsan la formación y la investigación turística en Marbella",
-   "fuente": "Diario Sur",
-   "fecha": "2026-11-17",
-   "enlace": "https://www.diariosur.es/marbella/cit-uma-impulsan-formacion-investigacion-turistica-marbella-20261117184527-nt.html",
+   "titular": "«Marbella no puede prosperar sin el turismo ruso»: Garri Kasparov, excampeón mundial de ajedrez y opositor a Vladímir Putin",
+   "fuente": "Área Costa del Sol",
+   "fecha": "2026-11-24",
+   "enlace": "https://www.areacostadelsol.com/marbella/marbella-no-puede-prosperar-sin-el-turismo-ruso-garri-kasparov-excampeon-mundial-de-ajedrez-y-opositor-a-vladimir-putin/",
    "medios": 1,
    "otros_titulares": [],
    "id": 24,
-   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S48-24.jpg"
+   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S49-24.jpg"
   },
   {
-   "titular": "Marriott incrementa un 60% sus branded residences en EMEA en tres años",
-   "fuente": "Hosteltur",
-   "fecha": "2026-11-17",
-   "enlace": "https://www.hosteltur.com/180036_marriott-incrementa-un-60-sus-branded-residences-en-emea-en-tres-anos.html",
+   "titular": "Elías Bendodo aborda en Marbella los retos del turismo, las infraestructuras y el futuro económico de la Costa del Sol",
+   "fuente": "Marbella Directo",
+   "fecha": "2026-11-23",
+   "enlace": "https://marbelladirecto.com/elias-bendodo-aborda-en-marbella-los-retos-del-turismo-las-infraestructuras-y-el-futuro-economico-de-la-costa-del-sol/",
    "medios": 1,
    "otros_titulares": [],
    "id": 25,
-   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S48-25.jpg"
+   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S49-25.jpg"
   },
   {
-   "titular": "Turismo Costa del Sol destaca el impacto turístico y solidario de la Media Maratón Holiday World Benalmádena",
-   "fuente": "El Noticiero Digital",
-   "fecha": "2026-11-17",
-   "enlace": "https://www.elnoticierodigital.com/turismo-costa-del-sol-destaca-el-impacto-turistico-y-solidario-de-la-media-maraton-holiday-world-benalmadena/",
+   "titular": "Marbella obtiene el máximo galardón de los premios Andalucía en Flor 2026 por la gestión de sus zonas verdes",
+   "fuente": "Ayuntamiento de Marbella",
+   "fecha": "2026-11-23",
+   "enlace": "https://www.marbella.es/actualidad/noticias/marbella-obtiene-el-maximo-galardon-de-los-premios-andalucia-en-flor-2026-por-la-gestion-de-sus-zonas-verdes.html",
    "medios": 1,
    "otros_titulares": [],
    "id": 26,
-   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S48-26.jpg"
+   "imagen": "%%FOTO_URL%%"
   },
   {
-   "titular": "La Costa del Sol se queda sin campos de golf: la demanda récord desborda una oferta de 70 instalaciones",
-   "fuente": "El Debate",
-   "fecha": "2026-11-17",
-   "enlace": "https://www.eldebate.com/espana/andalucia/malaga/20261117/costa-sol-queda-campos-golf-demanda-record-desborda-oferta-70-instalaciones_481528.html",
+   "titular": "Marbella albergará el 19 de diciembre un partido benéfico entre jugadores del...",
+   "fuente": "Ayuntamiento de Marbella",
+   "fecha": "2026-11-23",
+   "enlace": "https://www.marbella.es/actualidad/noticias/marbella-albergara-el-19-de-diciembre-un-partido-benefico-entre-jugadores-del-world-padel-soccer-y-veteranos-del-malaga-cf-a-favor-de-la-sonrisa-de-daniela.html",
    "medios": 1,
    "otros_titulares": [],
    "id": 27,
-   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S48-27.jpg"
-  },
-  {
-   "titular": "Marbella alcanzó en septiembre un récord de 5.766 trabajadores hoteleros, un 40,3% más que en 2025",
-   "fuente": "Al Sol de la Costa",
-   "fecha": "2026-11-17",
-   "enlace": "https://alsoldelacosta.com/marbella-alcanzo-en-septiembre-un-record-de-5-766-trabajadores-hoteleros-un-403-mas-que-en-2025/",
-   "medios": 1,
-   "otros_titulares": [],
-   "id": 28,
-   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S48-28.jpg"
-  },
-  {
-   "titular": "El conseller Bauzà visita el campus de Les Roches en Marbella en el marco de colaboración con la EHIB",
-   "fuente": "www.caib.es",
-   "fecha": "2026-11-16",
-   "enlace": "https://www.caib.es/webgoib/es/w/el-conseller-bauza-visita-el-campus-de-les-roches-en-marbella-en-el-marco-de-colaboracion-con-la-ehib",
-   "medios": 1,
-   "otros_titulares": [],
-   "id": 29,
-   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S48-29.jpg"
-  },
-  {
-   "titular": "El Ayuntamiento finaliza la renovación del acerado y la mejora del alumbrado en calle Las Torres, en Nueva Andalucía",
-   "fuente": "Ayuntamiento de Marbella",
-   "fecha": "2026-11-16",
-   "enlace": "https://www.marbella.es/actualidad/noticias/el-ayuntamiento-finaliza-la-renovacion-del-acerado-y-la-mejora-del-alumbrado-en-calle-las-torres-en-nueva-andalucia.html",
-   "medios": 1,
-   "otros_titulares": [],
-   "id": 30,
    "imagen": "%%FOTO_URL%%"
-  },
-  {
-   "titular": "La alcaldesa respalda a la asociación Marbella Verde en la primera jornada de puertas abiertas de sus huertos ecológicos",
-   "fuente": "Ayuntamiento de Marbella",
-   "fecha": "2026-11-16",
-   "enlace": "https://www.marbella.es/actualidad/noticias/la-alcaldesa-respalda-a-la-asociacion-marbella-verde-en-la-primera-jornada-de-puertas-abiertas-de-sus-huertos-ecologicos.html",
-   "medios": 1,
-   "otros_titulares": [],
-   "id": 31,
-   "imagen": "%%FOTO_URL%%"
-  },
-  {
-   "titular": "El Ayuntamiento destaca la iniciativa de crear una escuela del taxista y subraya...",
-   "fuente": "Ayuntamiento de Marbella",
-   "fecha": "2026-11-15",
-   "enlace": "https://www.marbella.es/actualidad/noticias/el-ayuntamiento-destaca-la-iniciativa-de-crear-una-escuela-del-taxista-y-subraya-el-papel-de-estos-profesionales-como-grandes-embajadores-de-marbella.html",
-   "medios": 1,
-   "otros_titulares": [],
-   "id": 32,
-   "imagen": "%%FOTO_URL%%"
-  },
-  {
-   "titular": "Llega la escuela de taxistas: la asociación mayoritaria de Marbella apuesta por la formación",
-   "fuente": "Diario Sur",
-   "fecha": "2026-11-15",
-   "enlace": "https://www.diariosur.es/marbella/llega-escuela-taxistas-asociacion-mayoritaria-marbella-apuesta-20261115212159-nt.html",
-   "medios": 2,
-   "otros_titulares": [
-    "Marbella tendrá una escuela de taxistas para formar a nuevos conductores y mejorar el servicio"
-   ],
-   "id": 33,
-   "imagen": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/not-2026-S48-33.jpg"
   }
  ],
  "graficas": [
   {
-   "clave": "pernoct_hotel",
-   "url": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/graf-2026-S48-pernoct_hotel.png",
-   "titulo": "Pernoctaciones hoteleras en Marbella"
+   "clave": "pernoct_apart",
+   "url": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/graf-2026-S49-pernoct_apart.png",
+   "titulo": "Pernoctaciones en apartamentos turísticos"
   },
   {
-   "clave": "adr",
-   "url": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/graf-2026-S48-adr.png",
-   "titulo": "Tarifa media diaria de los hoteles (€)"
+   "clave": "vut_viviendas",
+   "url": "https://ammaconsulting.github.io/newsletter-turismo-marbella/boletin/graf-2026-S49-vut_viviendas.png",
+   "titulo": "Viviendas de uso turístico registradas"
   }
  ],
  "fotos_portada": [
   {
-   "url": "https://ammaconsulting.github.io/newsletter-turismo-marbella/img/fotos/b012.jpg",
-   "credito": "Foto: Peter &amp; Michelle S · CC BY 2.0 · Wikimedia Commons",
-   "enlace": "https://commons.wikimedia.org/wiki/File:Marbella_beach_(5307442067).jpg"
+   "url": "https://ammaconsulting.github.io/newsletter-turismo-marbella/img/fotos/b011.jpg",
+   "credito": "Foto: Quant · CC BY-SA 3.0 · Wikimedia Commons",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Marbella_Beach_3.JPG"
   },
   {
-   "url": "https://ammaconsulting.github.io/newsletter-turismo-marbella/img/fotos/b009.jpg",
-   "credito": "Foto: Diliff · CC BY-SA 3.0 · Wikimedia Commons",
-   "enlace": "https://commons.wikimedia.org/wiki/File:Marbella_Beach,_Costa_Del_Sol,_Spain_-_Sept_2008.jpg"
+   "url": "https://ammaconsulting.github.io/newsletter-turismo-marbella/img/fotos/b045.jpg",
+   "credito": "Foto: Harvey Barrison from Massapequa, NY, USA · CC BY-SA 2.0 · Wikimedia Commons",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Marbella_2015_10_19_2050_(24620226562).jpg"
   },
   {
-   "url": "https://ammaconsulting.github.io/newsletter-turismo-marbella/img/fotos/b013.jpg",
-   "credito": "Foto: Peter &amp; Michelle S · CC BY 2.0 · Wikimedia Commons",
-   "enlace": "https://commons.wikimedia.org/wiki/File:Marbella_beach_(5307469139).jpg"
+   "url": "https://ammaconsulting.github.io/newsletter-turismo-marbella/img/fotos/b022.jpg",
+   "credito": "Foto: __Lolo__ · CC BY-SA 2.0 · Wikimedia Commons",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Puerto_Ban%C3%BAs_Marbella.jpg"
   },
   {
-   "url": "https://ammaconsulting.github.io/newsletter-turismo-marbella/img/fotos/b043.jpg",
-   "credito": "Foto: Hernán Piñera from Marbella · CC BY-SA 2.0 · Wikimedia Commons",
-   "enlace": "https://commons.wikimedia.org/wiki/File:Marbella_(16365059180).jpg"
+   "url": "https://ammaconsulting.github.io/newsletter-turismo-marbella/img/fotos/b035.jpg",
+   "credito": "Foto: Concepcion AMAT ORTA… · CC BY 3.0 · Wikimedia Commons",
+   "enlace": "https://commons.wikimedia.org/wiki/File:%C2%AE_S.D._MALAGA_MARBELLA_PASEO_MAR%C3%8DTIMO_(FARO)_-_panoramio.jpg"
   }
  ],
  "enlaces": {
@@ -634,74 +564,74 @@
  "_previo": {
   "turismo_marbella": {
    "viajeros_hotel": {
-    "periodo": "2026-09",
-    "mes": "septiembre de 2026",
-    "valor": 80024.0,
-    "anio_anterior": 76463.0,
-    "variacion_interanual_pct": 4.7,
+    "periodo": "2026-10",
+    "mes": "octubre de 2026",
+    "valor": 64670.0,
+    "anio_anterior": 67642.0,
+    "variacion_interanual_pct": -4.4,
     "indicador": "Viajeros en hoteles",
     "serie_ine": "EOT42428"
    },
    "pernoct_hotel": {
-    "periodo": "2026-09",
-    "mes": "septiembre de 2026",
-    "valor": 275757.0,
-    "anio_anterior": 271548.0,
-    "variacion_interanual_pct": 1.6,
+    "periodo": "2026-10",
+    "mes": "octubre de 2026",
+    "valor": 231506.0,
+    "anio_anterior": 246242.0,
+    "variacion_interanual_pct": -6.0,
     "indicador": "Pernoctaciones en hoteles",
     "serie_ine": "EOT42534"
    },
    "viajeros_esp": {
-    "periodo": "2026-09",
-    "mes": "septiembre de 2026",
-    "valor": 20456.0,
-    "anio_anterior": 16845.0,
-    "variacion_interanual_pct": 21.4,
+    "periodo": "2026-10",
+    "mes": "octubre de 2026",
+    "valor": 11827.0,
+    "anio_anterior": 14236.0,
+    "variacion_interanual_pct": -16.9,
     "indicador": "Viajeros residentes en España",
     "serie_ine": "EOT2759"
    },
    "viajeros_ext": {
-    "periodo": "2026-09",
-    "mes": "septiembre de 2026",
-    "valor": 59568.0,
-    "anio_anterior": 59618.0,
-    "variacion_interanual_pct": -0.1,
+    "periodo": "2026-10",
+    "mes": "octubre de 2026",
+    "valor": 52842.0,
+    "anio_anterior": 53406.0,
+    "variacion_interanual_pct": -1.1,
     "indicador": "Viajeros extranjeros",
     "serie_ine": "EOT2760"
    },
    "ocupacion_plazas": {
-    "periodo": "2026-09",
-    "mes": "septiembre de 2026",
-    "valor": 59.06,
-    "anio_anterior": 56.49,
-    "variacion_puntos": 2.6,
+    "periodo": "2026-10",
+    "mes": "octubre de 2026",
+    "valor": 52.41,
+    "anio_anterior": 53.79,
+    "variacion_puntos": -1.4,
     "indicador": "Ocupación hotelera por plazas (%)",
     "serie_ine": "EOT3152"
    },
    "estancia_media": {
-    "periodo": "2026-09",
-    "mes": "septiembre de 2026",
-    "valor": 3.45,
-    "anio_anterior": 3.55,
-    "variacion_interanual_pct": -2.8,
+    "periodo": "2026-10",
+    "mes": "octubre de 2026",
+    "valor": 3.58,
+    "anio_anterior": 3.64,
+    "variacion_interanual_pct": -1.6,
     "indicador": "Estancia media (días)",
     "serie_ine": "EOT2936"
    },
    "adr": {
-    "periodo": "2026-09",
-    "mes": "septiembre de 2026",
-    "valor": 286.57,
-    "anio_anterior": 252.79,
-    "variacion_interanual_pct": 13.4,
+    "periodo": "2026-10",
+    "mes": "octubre de 2026",
+    "valor": 206.57,
+    "anio_anterior": 204.38,
+    "variacion_interanual_pct": 1.1,
     "indicador": "Tarifa media diaria ADR (€)",
     "serie_ine": "EOT43542"
    },
    "revpar": {
-    "periodo": "2026-09",
-    "mes": "septiembre de 2026",
-    "valor": 231.18,
-    "anio_anterior": 199.65,
-    "variacion_interanual_pct": 15.8,
+    "periodo": "2026-10",
+    "mes": "octubre de 2026",
+    "valor": 148.22,
+    "anio_anterior": 151.82,
+    "variacion_interanual_pct": -2.4,
     "indicador": "Ingreso por habitación disponible RevPAR (€)",
     "serie_ine": "EOT43946"
    },
@@ -760,11 +690,11 @@
     "serie_ine": "VTE15629"
    },
    "cuota_extranjeros": {
-    "periodo": "2026-09",
-    "mes": "septiembre de 2026",
-    "valor": 74.4,
-    "anio_anterior": 78.0,
-    "variacion_puntos": -3.6,
+    "periodo": "2026-10",
+    "mes": "octubre de 2026",
+    "valor": 81.7,
+    "anio_anterior": 79.0,
+    "variacion_puntos": 2.7,
     "indicador": "Cuota de viajeros extranjeros en hoteles (%)"
    }
   },
