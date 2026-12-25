@@ -1,85 +1,95 @@
 {
- "generado": "2026-12-18T12:43:21Z",
- "edicion": "2026-S52",
- "edicion_texto": "Semana del 21 de diciembre de 2026",
- "envio": "2026-12-21T08:30:00+01:00",
- "envio_texto": "lunes 21 de diciembre a las 8:30",
+ "generado": "2026-12-25T13:44:01Z",
+ "edicion": "2026-S53",
+ "edicion_texto": "Semana del 28 de diciembre de 2026",
+ "envio": "2026-12-28T08:30:00+01:00",
+ "envio_texto": "lunes 28 de diciembre a las 8:30",
  "tema": {
-  "id": "hoteles",
-  "etiqueta": "TEMA DE LA SEMANA · HOTELES",
-  "foco": "Hoteles: viajeros, pernoctaciones, ocupación, estancia media, tarifa media (ADR) y RevPAR."
+  "id": "extrahotelero",
+  "etiqueta": "TEMA DE LA SEMANA · APARTAMENTOS Y VIVIENDAS TURÍSTICAS",
+  "foco": "Alojamiento extrahotelero: apartamentos turísticos (pernoctaciones, ocupación, origen) y viviendas de uso turístico (número y plazas)."
  },
- "novedades": [],
+ "novedades": [
+  "Viajeros en hoteles (noviembre de 2026)",
+  "Pernoctaciones en hoteles (noviembre de 2026)",
+  "Viajeros residentes en España (noviembre de 2026)",
+  "Viajeros extranjeros (noviembre de 2026)",
+  "Ocupación hotelera por plazas (%) (noviembre de 2026)",
+  "Estancia media (días) (noviembre de 2026)",
+  "Tarifa media diaria ADR (€) (noviembre de 2026)",
+  "Ingreso por habitación disponible RevPAR (€) (noviembre de 2026)",
+  "Cuota de viajeros extranjeros en hoteles (%) (noviembre de 2026)"
+ ],
  "turismo_marbella": {
   "viajeros_hotel": {
-   "periodo": "2026-10",
-   "mes": "octubre de 2026",
-   "valor": 64670.0,
-   "anio_anterior": 67642.0,
-   "variacion_interanual_pct": -4.4,
+   "periodo": "2026-11",
+   "mes": "noviembre de 2026",
+   "valor": 39113.0,
+   "anio_anterior": 43062.0,
+   "variacion_interanual_pct": -9.2,
    "indicador": "Viajeros en hoteles",
    "serie_ine": "EOT42428"
   },
   "pernoct_hotel": {
-   "periodo": "2026-10",
-   "mes": "octubre de 2026",
-   "valor": 231506.0,
-   "anio_anterior": 246242.0,
-   "variacion_interanual_pct": -6.0,
+   "periodo": "2026-11",
+   "mes": "noviembre de 2026",
+   "valor": 114520.0,
+   "anio_anterior": 140321.0,
+   "variacion_interanual_pct": -18.4,
    "indicador": "Pernoctaciones en hoteles",
    "serie_ine": "EOT42534"
   },
   "viajeros_esp": {
-   "periodo": "2026-10",
-   "mes": "octubre de 2026",
-   "valor": 11827.0,
-   "anio_anterior": 14236.0,
-   "variacion_interanual_pct": -16.9,
+   "periodo": "2026-11",
+   "mes": "noviembre de 2026",
+   "valor": 11334.0,
+   "anio_anterior": 11975.0,
+   "variacion_interanual_pct": -5.4,
    "indicador": "Viajeros residentes en España",
    "serie_ine": "EOT2759"
   },
   "viajeros_ext": {
-   "periodo": "2026-10",
-   "mes": "octubre de 2026",
-   "valor": 52842.0,
-   "anio_anterior": 53406.0,
-   "variacion_interanual_pct": -1.1,
+   "periodo": "2026-11",
+   "mes": "noviembre de 2026",
+   "valor": 27779.0,
+   "anio_anterior": 31086.0,
+   "variacion_interanual_pct": -10.6,
    "indicador": "Viajeros extranjeros",
    "serie_ine": "EOT2760"
   },
   "ocupacion_plazas": {
-   "periodo": "2026-10",
-   "mes": "octubre de 2026",
-   "valor": 52.41,
-   "anio_anterior": 53.79,
-   "variacion_puntos": -1.4,
+   "periodo": "2026-11",
+   "mes": "noviembre de 2026",
+   "valor": 34.14,
+   "anio_anterior": 39.04,
+   "variacion_puntos": -4.9,
    "indicador": "Ocupación hotelera por plazas (%)",
    "serie_ine": "EOT3152"
   },
   "estancia_media": {
-   "periodo": "2026-10",
-   "mes": "octubre de 2026",
-   "valor": 3.58,
-   "anio_anterior": 3.64,
-   "variacion_interanual_pct": -1.6,
+   "periodo": "2026-11",
+   "mes": "noviembre de 2026",
+   "valor": 2.93,
+   "anio_anterior": 3.26,
+   "variacion_interanual_pct": -10.1,
    "indicador": "Estancia media (días)",
    "serie_ine": "EOT2936"
   },
   "adr": {
-   "periodo": "2026-10",
-   "mes": "octubre de 2026",
-   "valor": 206.57,
-   "anio_anterior": 204.38,
-   "variacion_interanual_pct": 1.1,
+   "periodo": "2026-11",
+   "mes": "noviembre de 2026",
+   "valor": 159.3,
+   "anio_anterior": 170.86,
+   "variacion_interanual_pct": -6.8,
    "indicador": "Tarifa media diaria ADR (€)",
    "serie_ine": "EOT43542"
   },
   "revpar": {
-   "periodo": "2026-10",
-   "mes": "octubre de 2026",
-   "valor": 148.22,
-   "anio_anterior": 151.82,
-   "variacion_interanual_pct": -2.4,
+   "periodo": "2026-11",
+   "mes": "noviembre de 2026",
+   "valor": 80.79,
+   "anio_anterior": 94.78,
+   "variacion_interanual_pct": -14.8,
    "indicador": "Ingreso por habitación disponible RevPAR (€)",
    "serie_ine": "EOT43946"
   },
@@ -138,28 +148,28 @@
    "serie_ine": "VTE15629"
   },
   "cuota_extranjeros": {
-   "periodo": "2026-10",
-   "mes": "octubre de 2026",
-   "valor": 81.7,
-   "anio_anterior": 79.0,
-   "variacion_puntos": 2.7,
+   "periodo": "2026-11",
+   "mes": "noviembre de 2026",
+   "valor": 71.0,
+   "anio_anterior": 72.2,
+   "variacion_puntos": -1.2,
    "indicador": "Cuota de viajeros extranjeros en hoteles (%)"
   }
  },
  "acumulado_anual": {
   "viajeros_hotel": {
    "desde": "2026-01",
-   "hasta": "2026-10",
-   "total": 686887,
-   "anio_anterior": 652577,
-   "variacion_pct": 5.3
+   "hasta": "2026-11",
+   "total": 726000,
+   "anio_anterior": 695639,
+   "variacion_pct": 4.4
   },
   "pernoct_hotel": {
    "desde": "2026-01",
-   "hasta": "2026-10",
-   "total": 2374801,
-   "anio_anterior": 2312475,
-   "variacion_pct": 2.7
+   "hasta": "2026-11",
+   "total": 2489321,
+   "anio_anterior": 2452796,
+   "variacion_pct": 1.5
   }
  },
  "mercados_internacionales": {
@@ -230,24 +240,383 @@
  },
  "noticias_candidatas": [
   {
+   "titular": "Cómo se vive la Navidad en España: seis hoteles que descubren las tradiciones y planes de sus destinos",
+   "fuente": "OkDiario",
+   "fecha": "2026-12-24",
+   "enlace": "https://okdiario.com/cool/lifestyle/como-vive-navidad-espana-seis-hoteles-que-descubren-tradiciones-planes-sus-destinos-21454420",
+   "medios": 7,
+   "otros_titulares": [
+    "Marbella, Palma y Málaga lideran el ranking de los hoteles más caros de España esta Navidad",
+    "Andalucía rozará el 70% de ocupación hotelera en Navidad",
+    "Palma se sitúa entre los destinos más caros de España para alojarse en Navidad, con 368 euros por noche"
+   ],
+   "id": 1,
+   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S53-01.jpg"
+  },
+  {
+   "titular": "Marbella celebrará el próximo 11 de marzo la IX Feria de Empleo para favorecer...",
+   "fuente": "Ayuntamiento de Marbella",
+   "fecha": "2026-12-23",
+   "enlace": "https://www.marbella.es/actualidad/noticias/marbella-celebrara-el-proximo-11-de-marzo-la-ix-feria-de-empleo-para-favorecer-la-insercion-laboral-y-el-contacto-directo-entre-empresas-y-profesionales-2.html",
+   "medios": 1,
+   "otros_titulares": [],
+   "id": 2,
+   "imagen": "%%FOTO_URL%%"
+  },
+  {
+   "titular": "Nochevieja con Mestiza en Bonbonniere Marbella: cena, uvas y pista hasta 2027",
+   "fuente": "La Razón",
+   "fecha": "2026-12-23",
+   "enlace": "https://www.larazon.es/viajes/nochevieja-mestiza-bonbonniere-marbella-cena-uvas-pista-2027_202612236b2c39e1a7447d0a78c9096a.html",
+   "medios": 1,
+   "otros_titulares": [],
+   "id": 3,
+   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S53-03.jpg"
+  },
+  {
+   "titular": "Marbella da luz verde a rescatar la antigua residencia del INI en Las Chapas como hotel",
+   "fuente": "Malagaes",
+   "fecha": "2026-12-23",
+   "enlace": "https://www.malagaes.com/marbella-pino-gordo-residencia-ini-hotel-las-chapas/",
+   "medios": 3,
+   "otros_titulares": [
+    "La antigua residencia del Instituto Nacional de Industria en Marbella se convertirá en un hotel",
+    "Marbella aprueba convertir la antigua residencia del INI en un hotel y completar los accesos a la A-7"
+   ],
+   "id": 4,
+   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S53-04.jpg"
+  },
+  {
+   "titular": "La Nochevieja que muchos sueñan: cenas de lujo, hoteles con encanto y fiestas hasta el amanecer",
+   "fuente": "Forbes España",
+   "fecha": "2026-12-23",
+   "enlace": "https://forbes.es/ultima-hora/1096121/la-nochevieja-que-muchos-suenan-cenas-de-lujo-hoteles-con-encanto-y-fiestas-hasta-el-amanecer/",
+   "medios": 1,
+   "otros_titulares": [],
+   "id": 5,
+   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S53-05.jpg"
+  },
+  {
+   "titular": "Meliá apuesta por el lujo: 1.000 millones para renovar 90 hoteles que empezarán a dar fruto en 2027",
+   "fuente": "20 Minutos",
+   "fecha": "2026-12-23",
+   "enlace": "https://www.20minutos.es/theluxonomist/empresas/melia-apuesta-lujo-1000-millones-renovar-90-hoteles-empezaran-dar-fruto-2027_7077095_0.html",
+   "medios": 1,
+   "otros_titulares": [],
+   "id": 6,
+   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S53-06.jpg"
+  },
+  {
+   "titular": "Los jubilados cambian la Costa del Sol por los pueblos de Málaga: \"Pasar el invierno en los pueblos del interior es una opción muy económica\"",
+   "fuente": "El Confidencial",
+   "fecha": "2026-12-23",
+   "enlace": "https://www.elconfidencial.com/viajes/2026-12-23/jubilados-cambian-costa-del-sol-por-malaga-imserso_4492744/",
+   "medios": 1,
+   "otros_titulares": [],
+   "id": 7,
+   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S53-07.jpg"
+  },
+  {
+   "titular": "Málaga pierde más de una cuarta parte de su turismo nacional en noviembre",
+   "fuente": "101TV",
+   "fecha": "2026-12-23",
+   "enlace": "https://www.101tv.es/malaga/malaga-pierde-mas-de-una-cuarta-parte-de-su-turismo-nacional-en-noviembre/",
+   "medios": 1,
+   "otros_titulares": [],
+   "id": 8,
+   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S53-08.jpg"
+  },
+  {
+   "titular": "La Costa del Sol retrata el frenazo hotelero que sacude a España",
+   "fuente": "Preferente.com",
+   "fecha": "2026-12-23",
+   "enlace": "https://www.preferente.com/noticias-de-hoteles/la-costa-del-sol-retrata-el-frenazo-hotelero-que-sacude-a-espana-353740.html",
+   "medios": 1,
+   "otros_titulares": [],
+   "id": 9,
+   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S53-09.jpg"
+  },
+  {
+   "titular": "El Bazar Navideño de Cáritas celebra hasta el domingo su vigésimo primera edición con más de 80 puestos",
+   "fuente": "AZ Costa del Sol",
+   "fecha": "2026-12-23",
+   "enlace": "https://www.azcostadelsol.com/marbella/el-bazar-navideno-de-caritas-celebra-hasta-el-domingo-su-vigesimo-primera-edicion-con-mas-de-80-puestos/",
+   "medios": 1,
+   "otros_titulares": [],
+   "id": 10,
+   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S53-10.jpg"
+  },
+  {
+   "titular": "Antonio Benítez, Antonio Ayala y Moussa Niang, emisarios de los Reyes en Marbella",
+   "fuente": "Marbella24horas",
+   "fecha": "2026-12-23",
+   "enlace": "https://www.marbella24horas.es/local/antonio-benitez-antonio-ayala-y-moussa-niang-emisarios-de-los-reyes-en-marbella-44116",
+   "medios": 1,
+   "otros_titulares": [],
+   "id": 11,
+   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S53-11.jpg"
+  },
+  {
+   "titular": "Marbella baja el presupuesto de 2027 en Obras, Turismo y Juventud",
+   "fuente": "Marbella24horas",
+   "fecha": "2026-12-22",
+   "enlace": "https://www.marbella24horas.es/local/marbella-baja-el-presupuesto-de-2027-en-obras-turismo-y-juventud-44115",
+   "medios": 1,
+   "otros_titulares": [],
+   "id": 12,
+   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S53-12.jpg"
+  },
+  {
+   "titular": "Hidralia entrega 180 juguetes a tres asociaciones de Marbella",
+   "fuente": "Marbella24horas",
+   "fecha": "2026-12-22",
+   "enlace": "https://www.marbella24horas.es/local/hidralia-entrega-180-juguetes-a-tres-asociaciones-de-marbella-44113",
+   "medios": 1,
+   "otros_titulares": [],
+   "id": 13,
+   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S53-13.jpg"
+  },
+  {
+   "titular": "Marbella tramita un 50% más de expedientes por vehículos abandonados",
+   "fuente": "Marbella24horas",
+   "fecha": "2026-12-22",
+   "enlace": "https://www.marbella24horas.es/local/marbella-tramita-un-50-mas-de-expedientes-por-vehiculos-abandonados-44114",
+   "medios": 1,
+   "otros_titulares": [],
+   "id": 14,
+   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S53-14.jpg"
+  },
+  {
+   "titular": "Calamaro se suma al cartel de estrellas que estarán este verano en Marbella",
+   "fuente": "Marbella24horas",
+   "fecha": "2026-12-22",
+   "enlace": "https://www.marbella24horas.es/local/calamaro-se-suma-al-cartel-de-estrellas-que-estaran-este-verano-en-marbella-44112",
+   "medios": 1,
+   "otros_titulares": [],
+   "id": 15,
+   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S53-15.jpg"
+  },
+  {
+   "titular": "Turismo Costa del Sol refuerza su posicionamiento como destino de invierno en el mercado irlandés",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-22",
+   "enlace": "https://www.europapress.es/andalucia/malaga-00356/noticia-turismo-costa-sol-refuerza-posicionamiento-destino-invierno-mercado-irlandes-20261222154552.html",
+   "medios": 1,
+   "otros_titulares": [],
+   "id": 16,
+   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S53-16.jpg"
+  },
+  {
+   "titular": "Fuengirola suma 788 trabajadores más vinculados al turismo y aumenta las pernoctaciones hoteleras en 2026 - Home",
+   "fuente": "Home - Fuengirola",
+   "fecha": "2026-12-22",
+   "enlace": "https://www.fuengirola.es/fuengirola-suma-788-trabajadores-mas-vinculados-al-turismo-y-aumenta-las-pernoctaciones-hoteleras-en-2026/",
+   "medios": 1,
+   "otros_titulares": [],
+   "id": 17,
+   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S53-17.jpg"
+  },
+  {
+   "titular": "Málaga recupera veinte años después el vuelo directo con Pamplona",
+   "fuente": "Diario Sur",
+   "fecha": "2026-12-22",
+   "enlace": "https://www.diariosur.es/turismo/malaga-recupera-veinte-anos-despues-vuelo-directo-pamplona-20261222144250-nt.html",
+   "medios": 1,
+   "otros_titulares": [],
+   "id": 18,
+   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S53-18.jpg"
+  },
+  {
+   "titular": "Marbella, cuna internacional de talento para la hotelería, el hospitality y la economía de la experiencia",
+   "fuente": "Diario Sur",
+   "fecha": "2026-12-22",
+   "enlace": "https://www.diariosur.es/sociedad/educacion/marbella-cuna-internacional-talento-hoteleria-hospitality-economia-20261222131928-nt.html",
+   "medios": 1,
+   "otros_titulares": [],
+   "id": 19,
+   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S53-19.jpg"
+  },
+  {
+   "titular": "El Ayuntamiento refuerza su compromiso social con la entrega de 40 lotes...",
+   "fuente": "Ayuntamiento de Marbella",
+   "fecha": "2026-12-21",
+   "enlace": "https://www.marbella.es/actualidad/noticias/el-ayuntamiento-refuerza-su-compromiso-social-con-la-entrega-de-40-lotes-navidenos-para-usuarios-del-proyecto-municipal-faro-y-20-300-euros-en-tarjetas-de-ayuda-alimentaria-para-mas-de-200-familias.html",
+   "medios": 1,
+   "otros_titulares": [],
+   "id": 20,
+   "imagen": "%%FOTO_URL%%"
+  },
+  {
+   "titular": "El Ayuntamiento culmina la ampliación del parque de Los Naranjos en Nueva...",
+   "fuente": "Ayuntamiento de Marbella",
+   "fecha": "2026-12-21",
+   "enlace": "https://www.marbella.es/actualidad/noticias/el-ayuntamiento-culmina-la-ampliacion-del-parque-de-los-naranjos-en-nueva-andalucia-que-supera-los-1-900-metros-cuadrados-de-superficie.html",
+   "medios": 1,
+   "otros_titulares": [],
+   "id": 21,
+   "imagen": "%%FOTO_URL%%"
+  },
+  {
+   "titular": "Hidde Stock, al frente del Food & Beverage de Nobu Hotel Madrid",
+   "fuente": "Sivarious",
+   "fecha": "2026-12-21",
+   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNkdFRkxDYjJKMUdRUzQycWYxd3JBTDk3ZkhYS0JfTlRYRHU0U2lNbGRkX1NGOGZtYWtYS2d3Vmk2czZQUVRJODFoM1UzOVp0amNzalZINTlmUm9ocXZrY2pOM0dadGhOeEYtTUlPUzM0cmcwZGZzbHhZZnktdkhraG9SSndvMUhOb2tTN010U1pZM0xiamp3NHZ3a3l1UjdCaEdGVV92V3pBZDRHbnfSAbMBQVVfeXFMTmQ1bDdFUWxlTVRTTmlrUFJXWVpZTW5La25td3gxUGQ0LUdqNVZ1N3Z6bHdhQUlSQWhXVmt6cmc2WHhkNk5BZnRtZVZUNXhMTkRaTDc2blhnUWVPeUF1NndCVGJRYWR3Ql9wdUdnYi05eC05by1WZk1hbGxNQ05WVzMxYUI3VGluamRVdS1xZU43eGMtR3dRUmtfWE9FSzBGaVktaUR2UTZ6MjJFTTRyUm1FRlk?oc=5",
+   "medios": 1,
+   "otros_titulares": [],
+   "id": 22,
+   "imagen": "%%FOTO_URL%%"
+  },
+  {
+   "titular": "Marbella deberá ejecutar un acuerdo plenario de tiempos de Jesús Gil para legalizar las calles de Puerto Banús",
+   "fuente": "El Debate",
+   "fecha": "2026-12-21",
+   "enlace": "https://www.eldebate.com/espana/andalucia/malaga/20261221/marbella-debera-ejecutar-acuerdo-plenario-tiempos-jesus-gil-legalizar-calles-puerto-banus_493289.html",
+   "medios": 1,
+   "otros_titulares": [],
+   "id": 23,
+   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S53-23.jpg"
+  },
+  {
+   "titular": "Tres capturas y nuevas armas fuera de circulación fortalecen la seguridad de residentes y turistas en Cartagena",
+   "fuente": "Policía Nacional de Colombia",
+   "fecha": "2026-12-21",
+   "enlace": "https://www.policia.gov.co/noticia/tres-capturas-nuevas-armas-fuera-circulacion-fortalecen-seguridad-residentes-turistas-en",
+   "medios": 2,
+   "otros_titulares": [
+    "Tres hombres fueron capturados en Cartagena en operativos contra el homicidio y el hurto"
+   ],
+   "id": 24,
+   "imagen": "%%FOTO_URL%%"
+  },
+  {
+   "titular": "La Fiesta de las Migas de Torrox alcanza récord de asistencia: \"Ha vuelto a hacer historia\"",
+   "fuente": "La Opinión de Málaga",
+   "fecha": "2026-12-20",
+   "enlace": "https://www.laopiniondemalaga.es/axarquia/2026/12/20/fiesta-migas-torrox-alcanza-record-137693438.html",
+   "medios": 1,
+   "otros_titulares": [],
+   "id": 25,
+   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S53-25.jpg"
+  },
+  {
+   "titular": "El Marbella FC salva un punto en Linares en la última jugada (1-1)",
+   "fuente": "Marbella24horas",
+   "fecha": "2026-12-20",
+   "enlace": "https://www.marbella24horas.es/futbol/el-marbella-fc-salva-un-punto-en-linares-en-la-ultima-jugada-1-1-44090",
+   "medios": 1,
+   "otros_titulares": [],
+   "id": 26,
+   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S53-26.jpg"
+  },
+  {
+   "titular": "El Marbella juvenil entra tercero en la Copa del Rey tras ganar al Cádiz (3-2)",
+   "fuente": "Marbella24horas",
+   "fecha": "2026-12-20",
+   "enlace": "https://www.marbella24horas.es/futbol/el-marbella-juvenil-entra-tercero-en-la-copa-del-rey-tras-ganar-al-cadiz-3-2-44091",
+   "medios": 1,
+   "otros_titulares": [],
+   "id": 27,
+   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S53-27.jpg"
+  },
+  {
+   "titular": "Marbella celebrará el 19 de diciembre un torneo solidario de fútbol 7 para...",
+   "fuente": "Ayuntamiento de Marbella",
+   "fecha": "2026-12-19",
+   "enlace": "https://www.marbella.es/actualidad/noticias/marbella-celebrara-el-19-de-diciembre-un-torneo-solidario-de-futbol-7-para-apoyar-al-economato-de-la-agrupacion-de-cofradias-de-la-semana-santa.html",
+   "medios": 1,
+   "otros_titulares": [],
+   "id": 28,
+   "imagen": "%%FOTO_URL%%"
+  },
+  {
+   "titular": "Nuevos hoteles en España en 2027 para escapadas urbanas, isleñas y rurales",
+   "fuente": "Euronews.com",
+   "fecha": "2026-12-19",
+   "enlace": "https://es.euronews.com/2026/12/19/nuevos-hoteles-en-espana-en-2027-para-escapadas-urbanas-islenas-y-rurales",
+   "medios": 1,
+   "otros_titulares": [],
+   "id": 29,
+   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S53-29.jpg"
+  },
+  {
+   "titular": "Nuevos hoteles en España en 2027: 9 aperturas de lujo",
+   "fuente": "La Revue des Hôtels",
+   "fecha": "2026-12-19",
+   "enlace": "https://larevuedeshotels.com/es/nuevos-hoteles-lujo-espana-2027",
+   "medios": 1,
+   "otros_titulares": [],
+   "id": 30,
+   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S53-30.jpg"
+  },
+  {
+   "titular": "Marriott abrirá un nuevo hotel de lujo en Barcelona en junio de 2027",
+   "fuente": "El Liberal.cat",
+   "fecha": "2026-12-19",
+   "enlace": "https://www.elliberal.cat/2026/12/19/marriott-abrira-un-nuevo-hotel-de-lujo-en-barcelona-en-junio-de-2027/",
+   "medios": 1,
+   "otros_titulares": [],
+   "id": 31,
+   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S53-31.jpg"
+  },
+  {
+   "titular": "El refugio de Ana Mena está en este pueblo de Málaga conocido como 'El Jardín de la Costa del Sol': \"En cuanto tengo un día y medio libre, me planto allí\"",
+   "fuente": "La Opinión de Málaga",
+   "fecha": "2026-12-19",
+   "enlace": "https://www.laopiniondemalaga.es/malaga/2026/12/20/refugio-ana-mena-pueblo-malaga-jardin-costa-sol-estepona-vuelvo-dv-137605004.html",
+   "medios": 1,
+   "otros_titulares": [],
+   "id": 32,
+   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S53-32.jpg"
+  },
+  {
+   "titular": "El Ayuntamiento impulsa el comercio local con una campaña que convierte la...",
+   "fuente": "Ayuntamiento de Marbella",
+   "fecha": "2026-12-18",
+   "enlace": "https://www.marbella.es/actualidad/noticias/el-ayuntamiento-impulsa-el-comercio-local-con-una-campana-que-convierte-la-ilusion-navidena-en-una-invitacion-a-comprar-en-la-ciudad.html",
+   "medios": 1,
+   "otros_titulares": [],
+   "id": 33,
+   "imagen": "%%FOTO_URL%%"
+  },
+  {
+   "titular": "Marbella refuerza su apuesta por la inversión, la vivienda pública y el gasto...",
+   "fuente": "Ayuntamiento de Marbella",
+   "fecha": "2026-12-18",
+   "enlace": "https://www.marbella.es/actualidad/noticias/marbella-refuerza-su-apuesta-por-la-inversion-la-vivienda-publica-y-el-gasto-social-con-un-presupuesto-municipal-de-476-9-millones-para-2027.html",
+   "medios": 1,
+   "otros_titulares": [],
+   "id": 34,
+   "imagen": "%%FOTO_URL%%"
+  },
+  {
    "titular": "Turismo Costa del Sol refuerza su posición en un encuentro profesional para establecer relaciones de promoción turística en Milán",
    "fuente": "Malaga Actualidad",
    "fecha": "2026-12-18",
    "enlace": "https://www.malagactualidad.es/teletipos/77479-turismo-costa-del-sol-refuerza-su-posicion-en-un-encuentro-profesional-para-establecer-relaciones-de",
    "medios": 1,
    "otros_titulares": [],
-   "id": 1,
+   "id": 35,
    "imagen": "%%FOTO_URL%%"
   },
   {
-   "titular": "El grupo Peñarroya pone el foco en proyectos residenciales y hoteleros en Marbella",
-   "fuente": "Diario Sur",
-   "fecha": "2026-12-17",
-   "enlace": "https://www.diariosur.es/turismo/grupo-penarroya-pone-foco-proyectos-residenciales-hoteleros-20261217131917-nt.html",
+   "titular": "La Costa del Sol impulsa su apuesta por el segmento sport destination a través de su apoyo al rugby español",
+   "fuente": "AZ Costa del Sol",
+   "fecha": "2026-12-18",
+   "enlace": "https://www.azcostadelsol.com/costa-del-sol/la-costa-del-sol-impulsa-su-apuesta-por-el-segmento-sport-destination-a-traves-de-su-apoyo-al-rugby-espanol/",
    "medios": 1,
    "otros_titulares": [],
-   "id": 2,
-   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S52-02.jpg"
+   "id": 36,
+   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S53-36.jpg"
+  },
+  {
+   "titular": "Málaga aprovecha nuevos vuelos con el norte de Italia para impulsar ese mercado",
+   "fuente": "Málaga Hoy",
+   "fecha": "2026-12-18",
+   "enlace": "https://www.malagahoy.es/malaga/malaga-aprovecha-nuevos-vuelos-norte-italia-turismo-costa-sol_0_2008769754.html",
+   "medios": 1,
+   "otros_titulares": [],
+   "id": 37,
+   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S53-37.jpg"
   },
   {
    "titular": "Contratada la empresa para poner un obelisco de 800.000 euros en Marbella",
@@ -256,400 +625,42 @@
    "enlace": "https://www.marbella24horas.es/local/contratada-la-empresa-para-poner-un-obelisco-de-800-000-euros-en-marbella-44082",
    "medios": 1,
    "otros_titulares": [],
-   "id": 3,
-   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S52-03.jpg"
-  },
-  {
-   "titular": "El Palacio de Congresos contará hasta el 17 de enero con un parque de ocio, que...",
-   "fuente": "Ayuntamiento de Marbella",
-   "fecha": "2026-12-17",
-   "enlace": "https://www.marbella.es/actualidad/noticias/el-palacio-de-congresos-contara-hasta-el-17-de-enero-con-un-parque-de-ocio-que-tendra-como-principal-atractivo-una-pista-de-hielo-natural-que-ofrecera-3-500-entradas-gratuitas-para-los-escolares-de-la-ciudad.html",
-   "medios": 1,
-   "otros_titulares": [],
-   "id": 4,
-   "imagen": "%%FOTO_URL%%"
-  },
-  {
-   "titular": "El lujo copa el 43 % de la inversión hotelera en España y atrae al capital internacional",
-   "fuente": "20 Minutos",
-   "fecha": "2026-12-17",
-   "enlace": "https://www.20minutos.es/theluxonomist/empresas/lujo-copa-inversion-hotelera-espana-atrae-capital-internacional_7074669_0.html",
-   "medios": 1,
-   "otros_titulares": [],
-   "id": 5,
-   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S52-05.jpg"
-  },
-  {
-   "titular": "Turismo Costa del Sol reforzará la promoción del golf en Madrid con una doble cita de la Costa del Sol Golf Party en 2027",
-   "fuente": "Diputación de Málaga",
-   "fecha": "2026-12-17",
-   "enlace": "https://www.malaga.es/noticias/com1_md3_cd-55316/turismo-costa-del-sol-reforzara-la-promocion-del-golf-en-madrid-con-una-doble-cita-de-la-costa-del-sol-golf-party-en-2027",
-   "medios": 3,
-   "otros_titulares": [
-    "La Costa del Sol conquista Madrid por partida doble",
-    "Casa de las Flores, el hotel boutique de Lanzarote nominado a mejor desayuno de hotel en Madrid Fusión"
-   ],
-   "id": 6,
-   "imagen": "%%FOTO_URL%%"
-  },
-  {
-   "titular": "La Junta pondrá 500.000 euros para ampliar el Museo del Grabado",
-   "fuente": "El Periódico de Marbella",
-   "fecha": "2026-12-17",
-   "enlace": "https://www.elperiodicodemarbella.com/17593-2/",
-   "medios": 2,
-   "otros_titulares": [
-    "VOX reactiva la ampliación y remodelación del Museo del Grabado de Marbella con una enmienda de 500.000 euros a los Presupuestos de la Junta"
-   ],
-   "id": 7,
-   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S52-07.jpg"
-  },
-  {
-   "titular": "Peñarroya celebra 60 años con nueva marca y un modelo centrado en sus activos",
-   "fuente": "Vidaeconómica",
-   "fecha": "2026-12-17",
-   "enlace": "https://www.vidaeconomica.com/2026/12/penarroya-60-aniversario-nueva-marca-melia/",
-   "medios": 1,
-   "otros_titulares": [],
-   "id": 8,
-   "imagen": "%%FOTO_URL%%"
-  },
-  {
-   "titular": "Mijas vuelve a unir Navidad, turismo y solidaridad con la Ruta de los Árboles Solidarios",
-   "fuente": "AZ Costa del Sol",
-   "fecha": "2026-12-17",
-   "enlace": "https://www.azcostadelsol.com/mijas/mijas-vuelve-a-unir-navidad-turismo-y-solidaridad-con-la-ruta-de-los-arboles-solidarios/",
-   "medios": 3,
-   "otros_titulares": [
-    "Los hoteles donde celebrar la Navidad más glamourosa",
-    "A lo largo y ancho de España: diez ideas para pasar unas cenas de Navidad y Nochevieja a todo lujo"
-   ],
-   "id": 9,
-   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S52-09.jpg"
-  },
-  {
-   "titular": "El Ayuntamiento transformará la avenida de Los Girasoles de Nueva Andalucía con...",
-   "fuente": "Ayuntamiento de Marbella",
-   "fecha": "2026-12-16",
-   "enlace": "https://www.marbella.es/actualidad/noticias/el-ayuntamiento-transformara-la-avenida-de-los-girasoles-de-nueva-andalucia-con-cerca-de-1-900-metros-cuadrados-de-pradera-una-veintena-de-nuevos-arboles-y-seis-zonas-de-descanso.html",
-   "medios": 1,
-   "otros_titulares": [],
-   "id": 10,
-   "imagen": "%%FOTO_URL%%"
-  },
-  {
-   "titular": "Entregados los Premios de Comercio del Casco Antiguo de Marbella",
-   "fuente": "Marbella24horas",
-   "fecha": "2026-12-16",
-   "enlace": "https://www.marbella24horas.es/local/entregados-los-premios-de-comercio-del-casco-antiguo-de-marbella-44073",
-   "medios": 1,
-   "otros_titulares": [],
-   "id": 11,
-   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S52-11.jpg"
-  },
-  {
-   "titular": "IU critica los presupuestos de Marbella: \"irreales y alejados de las necesidades\"",
-   "fuente": "Marbella24horas",
-   "fecha": "2026-12-16",
-   "enlace": "https://www.marbella24horas.es/local/iu-critica-los-presupuestos-de-marbella-irreales-y-alejados-de-las-necesidades-44072",
-   "medios": 1,
-   "otros_titulares": [],
-   "id": 12,
-   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S52-12.jpg"
-  },
-  {
-   "titular": "Marbella reunirá este domingo a cerca de 200 deportistas en el XII Torneo Benéfico de Katas a favor de AFIMAR",
-   "fuente": "Ayuntamiento de Marbella",
-   "fecha": "2026-12-16",
-   "enlace": "https://www.marbella.es/actualidad/noticias/marbella-reunira-este-domingo-a-cerca-de-200-deportistas-en-el-xii-torneo-benefico-de-katas-a-favor-de-afimar.html",
-   "medios": 1,
-   "otros_titulares": [],
-   "id": 13,
-   "imagen": "%%FOTO_URL%%"
-  },
-  {
-   "titular": "La alcaldesa destaca el papel del comercio de proximidad como motor económico y...",
-   "fuente": "Ayuntamiento de Marbella",
-   "fecha": "2026-12-16",
-   "enlace": "https://www.marbella.es/actualidad/noticias/la-alcaldesa-destaca-el-papel-del-comercio-de-proximidad-como-motor-economico-y-elemento-esencial-de-la-identidad-de-marbella.html",
-   "medios": 1,
-   "otros_titulares": [],
-   "id": 14,
-   "imagen": "%%FOTO_URL%%"
-  },
-  {
-   "titular": "Francesco Roccato, director del hotel Puente Romano: \"El reto de Marbella es mantener la calidad ante el rápido crecimiento de la ciudad\"",
-   "fuente": "La Opinión de Málaga",
-   "fecha": "2026-12-16",
-   "enlace": "https://www.laopiniondemalaga.es/marbella/2026/12/16/hotel-lujo-marbella-137553944.html",
-   "medios": 1,
-   "otros_titulares": [],
-   "id": 15,
-   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S52-15.jpg"
-  },
-  {
-   "titular": "Turismo Costa del Sol muestra su propuesta de alto nivel a 36 profesionales de Australia y Nueva Zelanda",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-16",
-   "enlace": "https://www.europapress.es/andalucia/malaga-00356/noticia-turismo-costa-sol-muestra-propuesta-alto-nivel-36-profesionales-australia-nueva-zelanda-20261216105152.html",
-   "medios": 3,
-   "otros_titulares": [
-    "La Costa del Sol muestra su oferta de alto nivel a profesionales turísticos de Australia y Nueva Zelanda en unas jornadas de Turespaña",
-    "Turismo Costa del Sol impulsa su promoción entre turoperadores de Australia y Nueva Zelanda en Málaga"
-   ],
-   "id": 16,
-   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S52-16.jpg"
-  },
-  {
-   "titular": "El Gobierno de España cierra dos accesos de la A-7 a través de la Demarcación de Carreteras generando malestar entre los vecinos",
-   "fuente": "Autobild",
-   "fecha": "2026-12-16",
-   "enlace": "https://www.autobild.es/motor/gobierno-espana-cierra-dos-accesos-7-marbella-traves-demarcacion-carreteras-generando-malestar-entre-vecinos_7073146_0.html",
-   "medios": 1,
-   "otros_titulares": [],
-   "id": 17,
-   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S52-17.jpg"
-  },
-  {
-   "titular": "Marbella instalará un millar placas solares en cinco colegios dentro del plan...",
-   "fuente": "Ayuntamiento de Marbella",
-   "fecha": "2026-12-15",
-   "enlace": "https://www.marbella.es/actualidad/noticias/marbella-instalara-un-millar-placas-solares-en-cinco-colegios-dentro-del-plan-integral-de-climatizacion-de-todos-los-centros-educativos-del-municipio.html",
-   "medios": 1,
-   "otros_titulares": [],
-   "id": 18,
-   "imagen": "%%FOTO_URL%%"
-  },
-  {
-   "titular": "El Ayuntamiento de Marbella renovará dos locales en La Patera para fomentar la participación ciudadana",
-   "fuente": "La Opinión de Málaga",
-   "fecha": "2026-12-15",
-   "enlace": "https://www.laopiniondemalaga.es/marbella/2026/12/15/marbella-obras-vecinos-137518702.html",
-   "medios": 1,
-   "otros_titulares": [],
-   "id": 19,
-   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S52-19.jpg"
-  },
-  {
-   "titular": "El hotel de cinco estrellas en el centro de Sevilla con las mejores vistas de la ciudad",
-   "fuente": "Idealista",
-   "fecha": "2026-12-15",
-   "enlace": "https://www.idealista.com/news/inmobiliario/hoteles/2026/12/15/929207-el-hotel-de-cinco-estrellas-en-el-centro-de-sevilla-con-las-mejores-vistas-de-la",
-   "medios": 1,
-   "otros_titulares": [],
-   "id": 20,
-   "imagen": "%%FOTO_URL%%"
-  },
-  {
-   "titular": "Globales negocia comprar a Brookfield el hotel Benalma por 80 millones",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15",
-   "enlace": "https://amp.expansion.com/empresas/2026/12/16/globales-negocia-comprar-brookfield-hotel-benalma-80-millones.html",
-   "medios": 1,
-   "otros_titulares": [],
-   "id": 21,
-   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S52-21.jpg"
-  },
-  {
-   "titular": "Turismo Costa del Sol impulsa una nueva edición de la campaña de concienciación escolar sobre la importancia del Turismo que ya ha alcanzado a 2.500 alumnos",
-   "fuente": "Diputación de Málaga",
-   "fecha": "2026-12-15",
-   "enlace": "https://www.malaga.es/noticias/com1_md3_cd-55302/turismo-costa-del-sol-impulsa-una-nueva-edicion-de-la-campana-de-concienciacion-escolar-sobre-la-importancia-del-turismo-que-ya-ha-alcanzado-a-2-500-alumnos?com1_prt=1",
-   "medios": 3,
-   "otros_titulares": [
-    "Una campaña digital impulsa las visitas desde Italia a la Costa del Sol",
-    "Turismo Costa del Sol aumenta en un 30,77% sus visitantes provenientes desde Italia tras una campaña digital"
-   ],
-   "id": 22,
-   "imagen": "%%FOTO_URL%%"
-  },
-  {
-   "titular": "Marbella refuerza su colaboración con ProDunas para acercar la protección del litoral a más de 1.800 escolares",
-   "fuente": "Diario Sur",
-   "fecha": "2026-12-14",
-   "enlace": "https://www.diariosur.es/marbella/marbella-refuerza-colaboracion-produnas-acercar-proteccion-litoral-escolares-20261214181818-nt_amp.html",
-   "medios": 1,
-   "otros_titulares": [],
-   "id": 23,
-   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S52-23.jpg"
-  },
-  {
-   "titular": "Luz verde a un proyecto 321 viviendas, un hotel de lujo y un gran parque fluvial junto al mar en Marbella",
-   "fuente": "Diario Sur",
-   "fecha": "2026-12-14",
-   "enlace": "https://www.diariosur.es/marbella/luz-verde-proyecto-321-viviendas-hotel-lujo-20261214222358-nt.html",
-   "medios": 1,
-   "otros_titulares": [],
-   "id": 24,
-   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S52-24.jpg"
-  },
-  {
-   "titular": "Restaurantes, hoteles y clubes presentan sus menús y fiestas de fin de año",
-   "fuente": "Vinetur",
-   "fecha": "2026-12-14",
-   "enlace": "https://www.vinetur.com/es/20261214113154/restaurantes-hoteles-y-clubes-presentan-sus-menus-y-fiestas-de-fin-de-ano.html",
-   "medios": 1,
-   "otros_titulares": [],
-   "id": 25,
-   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S52-25.jpg"
-  },
-  {
-   "titular": "Baleares anticipa otra primavera de bonanza para sus hoteles",
-   "fuente": "Preferente.com",
-   "fecha": "2026-12-14",
-   "enlace": "https://www.preferente.com/noticias-de-hoteles/baleares-anticipa-otra-primavera-de-bonanza-para-sus-hoteles-353579.html",
-   "medios": 1,
-   "otros_titulares": [],
-   "id": 26,
-   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S52-26.jpg"
-  },
-  {
-   "titular": "Turismo Costa del Sol impulsa la compensación de cerca de diez toneladas de CO₂ del Festival de Cine Francés de Málaga a través de su proyecto Huella Zero",
-   "fuente": "Diputación de Málaga",
-   "fecha": "2026-12-14",
-   "enlace": "https://www.malaga.es/noticias/com1_md3_cd-55298/turismo-costa-del-sol-impulsa-la-compensacion-de-cerca-de-diez-toneladas-de-co-8322-del-festival-de-cine-frances-de-malaga-a-traves-de-su-proyecto-huella-zero",
-   "medios": 1,
-   "otros_titulares": [],
-   "id": 27,
-   "imagen": "%%FOTO_URL%%"
-  },
-  {
-   "titular": "Turista alemán fue baleado por cadena de oro en Cartagena: alcaldía ofrece $50 millones por los responsables",
-   "fuente": "Revista Semana",
-   "fecha": "2026-12-14",
-   "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQNlVzbWo0NG1oRi1WMGFfNmFubmxLVmF2Y2NhbDFOX1lsZ21Vdms5cnRUZ3pyLVlxNUdrSndOWnRuTlJ4SjN6emt4d0hsbTF3WkJqSUxEQXRsQURFZkZvbnVwS01vMnBaSHhrOGZHSHhsd0ZqdkIzWmVVWkU4QVVHMFNlT1dUVEZzYVh1M3JJWlZaVE91UlZQR0liTnNJZ3VSaVRCWVBMdGJLekNqWG1DS2lpNFlTcGZzbU1KbXBtdTkwOWVlcWdRZnFKcERIUS1mM1VVNlVGZ01IOW9CalRLeFh0UmU3RG1OeHF3UGRGTkFLM3lLYmc?oc=5",
-   "medios": 1,
-   "otros_titulares": [],
-   "id": 28,
-   "imagen": "%%FOTO_URL%%"
-  },
-  {
-   "titular": "Jorge Manzur, director de hotel de lujo, sobre el trato con el cliente: \"Si les llamas por su nombre, tienes el 50% del trabajo hecho\"",
-   "fuente": "El Confidencial",
-   "fecha": "2026-12-13",
-   "enlace": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-13/jorge-manzur-hotel-lujo-cliente_4482091/",
-   "medios": 1,
-   "otros_titulares": [],
-   "id": 29,
-   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S52-29.jpg"
-  },
-  {
-   "titular": "Costa del Sol gana un 30,77% de viajeros procedentes de Italia",
-   "fuente": "OpenGolf",
-   "fecha": "2026-12-13",
-   "enlace": "https://opengolf.es/no-todo-golf/italia-mira-hacia-la-costa-del-sol-con-un-incremento-del-3077-en-pasajeros/",
-   "medios": 1,
-   "otros_titulares": [],
-   "id": 30,
-   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S52-30.jpg"
-  },
-  {
-   "titular": "Sin AVE en el puente y con la venta parada hasta el 17: el turismo de la Costa del Sol mira el calendario",
-   "fuente": "Malagaes",
-   "fecha": "2026-12-11",
-   "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOF9yNlo5dHJ5YTN4VGxLbGFYazZXSEhOcDdUWkpRZDZQalRXeUtMMEVrRjFQOXljQWs3b0lMVkFlaWJqcnE5VmE5cVVZd2djS1FMektNaG9oZTNRMU5NM1lnS2ZYM0VaakY4SGZUS1BLQTJpUVh2YXdTZUV6UDNHUFVfN1lRLUZpQmJsNXFR?oc=5",
-   "medios": 1,
-   "otros_titulares": [],
-   "id": 31,
-   "imagen": "%%FOTO_URL%%"
-  },
-  {
-   "titular": "Una colisión entre una moto y un turismo provoca retenciones en la A-7 a la altura de Calahonda",
-   "fuente": "101TV",
-   "fecha": "2026-12-11",
-   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWVU3VW9vWjNoeU0wU2owelVmXy02TE9WYjFUazZHYVhudmVMcWN5dHJMUG9pRWZheDZLR2d1UWVaakFMdG4tVi1CMllwVWZBTnhaZzJhVUdrSGxzZkhzVFphTG9TZGVXU2tzR3NHb1Q5ZzZtbExPSGx0OHViRTZJY3hXcFgyTlhWYW5QUmtGZlFRM0dXQTRRU1FORFhydjdhM3AtZHhaZkkxRndPNG1iRG83YjVKOWtPNGo4TFJ0eHBtQnBYMXJwcUJ0QkotczQ?oc=5",
-   "medios": 1,
-   "otros_titulares": [],
-   "id": 32,
-   "imagen": "%%FOTO_URL%%"
-  },
-  {
-   "titular": "El Bazar Navideño de Cáritas celebra hasta el domingo su vigésimo primera...",
-   "fuente": "Ayuntamiento de Marbella",
-   "fecha": "2026-12-10",
-   "enlace": "https://www.marbella.es/actualidad/noticias/el-bazar-navideno-de-caritas-celebra-hasta-el-domingo-su-vigesimo-primera-edicion-con-mas-de-80-puestos-de-artesania-decoracion-moda-o-gastronomia.html",
-   "medios": 2,
-   "otros_titulares": [
-    "El Bazar Navideño de Cáritas alcanza su 21ª edición en Marbella"
-   ],
-   "id": 33,
-   "imagen": "%%FOTO_URL%%"
-  },
-  {
-   "titular": "Barceló se hace con el control del negocio del hotel de lujo de Canfranc hasta 2092",
-   "fuente": "EjePrime",
-   "fecha": "2026-12-10",
-   "enlace": "https://www.ejeprime.com/hoteles/barcelo-se-hace-con-el-control-del-negocio-del-hotel-de-lujo-de-canfranc-hasta-2092",
-   "medios": 1,
-   "otros_titulares": [],
-   "id": 34,
-   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S52-34.jpg"
-  },
-  {
-   "titular": "Turismo Costa del Sol acerca su modelo de gestión y promoción turística a estudiantes internacionales",
-   "fuente": "El Noticiero Digital",
-   "fecha": "2026-12-10",
-   "enlace": "https://www.elnoticierodigital.com/turismo-costa-del-sol-acerca-su-modelo-de-gestion-y-promocion-turistica-a-estudiantes-internacionales/",
-   "medios": 2,
-   "otros_titulares": [
-    "Unmodelo para enseñar: la Costa del Sol comparte su gestión turística con estudiantes internacionales"
-   ],
-   "id": 35,
-   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S52-35.jpg"
-  },
-  {
-   "titular": "Madrid Unique Destination consolida su modelo de turismo de alto impacto con 68 socios",
-   "fuente": "La Voz de Madrid",
-   "fecha": "2026-12-10",
-   "enlace": "https://lavozmadrid.es/madrid-capital/madrid/madrid-unique-destination-consolida-su-modelo-de-turismo-de-alto-impacto-con-68-socios",
-   "medios": 1,
-   "otros_titulares": [],
-   "id": 36,
-   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S52-36.jpg"
-  },
-  {
-   "titular": "Marbella se olvida de las colonias felinas en los presupuestos para 2027",
-   "fuente": "Marbella24horas",
-   "fecha": "2026-12-10",
-   "enlace": "https://www.marbella24horas.es/local/marbella-se-olvida-de-las-colonias-felinas-en-los-presupuestos-para-2027-44034",
-   "medios": 1,
-   "otros_titulares": [],
-   "id": 37,
-   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S52-37.jpg"
+   "id": 38,
+   "imagen": "https://josehino.github.io/newsletter-turismo-marbella/boletin/not-2026-S53-38.jpg"
   }
  ],
  "graficas": [
   {
-   "clave": "pernoct_hotel",
-   "url": "https://josehino.github.io/newsletter-turismo-marbella/boletin/graf-2026-S52-pernoct_hotel.png",
-   "titulo": "Pernoctaciones hoteleras en Marbella"
+   "clave": "pernoct_apart",
+   "url": "https://josehino.github.io/newsletter-turismo-marbella/boletin/graf-2026-S53-pernoct_apart.png",
+   "titulo": "Pernoctaciones en apartamentos turísticos"
   },
   {
-   "clave": "adr",
-   "url": "https://josehino.github.io/newsletter-turismo-marbella/boletin/graf-2026-S52-adr.png",
-   "titulo": "Tarifa media diaria de los hoteles (€)"
+   "clave": "vut_viviendas",
+   "url": "https://josehino.github.io/newsletter-turismo-marbella/boletin/graf-2026-S53-vut_viviendas.png",
+   "titulo": "Viviendas de uso turístico registradas"
   }
  ],
  "fotos_portada": [
   {
-   "url": "https://josehino.github.io/newsletter-turismo-marbella/img/fotos/b016.jpg",
-   "credito": "Foto: Tina207 · CC BY 4.0 · Wikimedia Commons",
-   "enlace": "https://commons.wikimedia.org/wiki/File:Marbella_Old_Town.jpg"
+   "url": "https://josehino.github.io/newsletter-turismo-marbella/img/fotos/b037.jpg",
+   "credito": "Foto: Concepcion AMAT ORTA… · CC BY 3.0 · Wikimedia Commons",
+   "enlace": "https://commons.wikimedia.org/wiki/File:%C2%AE_S.D._MALAGA_MARBELLA_PASEO_MAR%C3%8DTIMO_(FARO)_-_panoramio_(5).jpg"
   },
   {
-   "url": "https://josehino.github.io/newsletter-turismo-marbella/img/fotos/b029.jpg",
-   "credito": "Foto: Konrad Hädener from Thun, Switzerland · CC BY 2.0 · Wikimedia Commons",
-   "enlace": "https://commons.wikimedia.org/wiki/File:Marbella_(25989802824).jpg"
+   "url": "https://josehino.github.io/newsletter-turismo-marbella/img/fotos/b027.jpg",
+   "credito": "Foto: Ypsilon from Finland · CC0 · Wikimedia Commons",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Plaza_de_los_Naranjos_and_Ayuntamiento.JPG"
   },
   {
-   "url": "https://josehino.github.io/newsletter-turismo-marbella/img/fotos/b032.jpg",
-   "credito": "Foto: Harvey Barrison from Massapequa, NY, USA · CC BY-SA 2.0 · Wikimedia Commons",
-   "enlace": "https://commons.wikimedia.org/wiki/File:Marbella_2015_10_20_1738_(24372684599).jpg"
+   "url": "https://josehino.github.io/newsletter-turismo-marbella/img/fotos/b036.jpg",
+   "credito": "Foto: Concepcion AMAT ORTA… · CC BY 3.0 · Wikimedia Commons",
+   "enlace": "https://commons.wikimedia.org/wiki/File:%C2%AE_S.D._MALAGA_MARBELLA_PASEO_MAR%C3%8DTIMO_(FARO)_-_panoramio_(4).jpg"
   },
   {
-   "url": "https://josehino.github.io/newsletter-turismo-marbella/img/fotos/b041.jpg",
-   "credito": "Foto: Hernán Piñera from Marbella · CC BY-SA 2.0 · Wikimedia Commons",
-   "enlace": "https://commons.wikimedia.org/wiki/File:Sea_and_mountain_(29755104913).jpg"
+   "url": "https://josehino.github.io/newsletter-turismo-marbella/img/fotos/b040.jpg",
+   "credito": "Foto: Diliff · CC BY-SA 3.0 · Wikimedia Commons",
+   "enlace": "https://commons.wikimedia.org/wiki/File:Marbella_from_La_Concha,_Andalucia,_Spain_-_Sept_2009.jpg"
   }
  ],
  "enlaces": {
