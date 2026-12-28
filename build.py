@@ -40,7 +40,7 @@ plt.rcParams.update(plt_rc)
 
 RAIZ = Path(__file__).parent
 SALIDA = RAIZ / "docs" / "boletin"
-WEB = "https://josehino.github.io/newsletter-turismo-marbella"
+WEB = "https://ammaconsulting.github.io/newsletter-turismo-marbella"
 ECO = "https://ammaconsulting.github.io/observatorio-economico-marbella/data"
 UA = {"User-Agent": "boletin-turismo-marbella/1.0"}
 

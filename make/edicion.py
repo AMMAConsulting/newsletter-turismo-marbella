@@ -17,8 +17,8 @@ OPENAI = 12135169
 MODELO = "gpt-4o"
 REVISOR = "josemariahf612@gmail.com"
 SUSC_HOOK = "https://hook.eu1.make.com/4ckbk32a0fxkobuky054q5xljtiwwjn7"
-WEB = "https://josehino.github.io/newsletter-turismo-marbella"
-RAW = "https://raw.githubusercontent.com/JoseHino/newsletter-turismo-marbella/main/docs/boletin"
+WEB = "https://ammaconsulting.github.io/newsletter-turismo-marbella"
+RAW = "https://raw.githubusercontent.com/AMMAConsulting/newsletter-turismo-marbella/main/docs/boletin"
 CLAVE = os.environ["CLAVE"]
 REMITENTE = "Marbella en Datos <proyectos1@ammaconsulting.com>"
 

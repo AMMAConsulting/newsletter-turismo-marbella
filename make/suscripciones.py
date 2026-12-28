@@ -10,7 +10,7 @@ HOOK = 3938649
 STORE = 225550
 SMTP = 12133954
 HOOK_URL = "https://hook.eu1.make.com/4ckbk32a0fxkobuky054q5xljtiwwjn7"
-WEB = "https://josehino.github.io/newsletter-turismo-marbella"
+WEB = "https://ammaconsulting.github.io/newsletter-turismo-marbella"
 SAL = os.environ["CLAVE"]
 REMITENTE = "Marbella en Datos <proyectos1@ammaconsulting.com>"
 
