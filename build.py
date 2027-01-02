@@ -57,6 +57,7 @@ SERIES = {
     "estancia_media":   ("EOT2936",  "Estancia media (días)"),
     "adr":              ("EOT43542", "Tarifa media diaria ADR (€)"),
     "revpar":           ("EOT43946", "Ingreso por habitación disponible RevPAR (€)"),
+    "empleo_hotel":     ("EOT3296",  "Personal empleado en hoteles"),
     "pernoct_apart":    ("EOT41394", "Pernoctaciones en apartamentos turísticos"),
     "ocup_apart":       ("EOT9851",  "Ocupación de apartamentos turísticos (%)"),
     "pernoct_apart_esp": ("EOT9425", "Pernoctaciones en apartamentos de residentes en España"),
@@ -74,7 +75,7 @@ TEMAS = [
     {"id": "mercados", "etiqueta": "TEMA DE LA SEMANA · MERCADOS INTERNACIONALES",
      "foco": "Mercados: de qué países llegan los visitantes, peso del turista extranjero frente al nacional y su evolución."},
     {"id": "empleo", "etiqueta": "TEMA DE LA SEMANA · EMPLEO Y ECONOMÍA",
-     "foco": "Empleo: paro registrado, afiliación a la Seguridad Social, contratos y estabilidad (indefinidos)."},
+     "foco": "Empleo y economía: personal empleado en hoteles, paro registrado, afiliación a la Seguridad Social, contratos y estabilidad (indefinidos), ADR y RevPAR."},
 ]
 
 def hora_madrid(fecha, hh, mm):
@@ -493,9 +494,9 @@ def tarjetas_tema(tema, d):
             a = p["top_pernoctaciones_hotel"][0]
             out.append(kpi(f'Primer mercado ({p["mes"].split(" ")[0]})', a["pais"], None))
     else:
+        tarjeta("empleo_hotel", "Empleo hotelero")
         tarjeta("paro_registrado", "Paro registrado", inv=True, src=e)
         tarjeta("afiliados_seguridad_social", "Afiliados S. Social", src=e)
-        tarjeta("contratos", "Contratos firmados", src=e)
         x = e.get("contratos")
         if x and "pct_indefinidos" in x:
             out.append(kpi(f'Contratos indefinidos ({mes_corto(x)})', num(x["pct_indefinidos"], 1) + " %", None))
@@ -559,7 +560,10 @@ def main():
     lunes = hoy - dt.timedelta(days=hoy.weekday()) + dt.timedelta(days=7 if hoy.weekday() >= 4 else 0)
     anio, semana, _ = lunes.isocalendar()
     edicion = f"{anio}-S{semana:02d}"
-    tema = TEMAS[semana % len(TEMAS)]
+    # Rotación por semanas absolutas (no por nº de semana ISO): con semana % 4,
+    # la S53 y la S01 daban el mismo resto y el tema se repetía al cambiar de año.
+    # El desplazamiento ancla la 2027-S01 en empleo/economía.
+    tema = TEMAS[(lunes.toordinal() // 7 + 3) % len(TEMAS)]
     previo = {}
     if (SALIDA / "datos.json").exists():
         previo = json.loads((SALIDA / "datos.json").read_text(encoding="utf-8"))
@@ -630,8 +634,8 @@ def main():
         "extrahotelero": [("pernoct_apart", "Pernoctaciones en apartamentos turísticos", grafica_interanual, series["pernoct_apart"]),
                           ("vut_viviendas", "Viviendas de uso turístico registradas", grafica_columnas, series["vut_viviendas"][-8:])],
         "mercados": [("cuota_ext", "Peso de los viajeros extranjeros en hoteles (%)", grafica_linea, cuota)],
-        "empleo": [("paro", "Paro registrado en Marbella", grafica_linea, paro_s),
-                   ("afiliacion", "Afiliados a la Seguridad Social (residentes)", grafica_linea, afi_s)],
+        "empleo": [("empleo_hotel", "Personal empleado en hoteles de Marbella", grafica_interanual, series["empleo_hotel"]),
+                   ("paro", "Paro registrado en Marbella", grafica_linea, paro_s)],
     }[tema["id"]]
     graficas = []
     if tema["id"] == "mercados" and paises:
